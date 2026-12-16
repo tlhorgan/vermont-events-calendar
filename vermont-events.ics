@@ -5,40 +5,10 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Vermont Events
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:Library Littles Playgroup
-DTSTART:20261216T110000
-DTEND:20261216T114500
-DTSTAMP:20261216T050549Z
-UID:bd99f16ed720eddbe2628dabad277e@vermont-events
-DESCRIPTION:Clap your hands for the Library Littles! This weekly drop-in p
- rogram brings babies\, toddlers\, and their caregivers together for playti
- me\, connection\, and community in a warm and nurturing environment. Each 
- week will feature a variety of different play stations for young children 
- to explore. Recommended for ages 0-3 with caregiver. No registration neces
- sary. Wednesdays\, 11-11:45 a.m. Every week through Dec 16\, 2026.\n\nSour
- ces: Vermont Public
-LOCATION:Fletcher Free Library\, 235 College St
-URL:https://www.vermontpublic.org/vermont-events-calendar/event/library-li
- ttles-playgroup-04-09-2026-23-16-50
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Stories & Songs for Library Littles
-DTSTART:20261216T110000
-DTEND:20261216T113000
-DTSTAMP:20261216T050549Z
-UID:9cfde861c7ccd24b8714cb7e0ae932@vermont-events
-DESCRIPTION:Storytime\, songs\, and open play for babies\, toddlers\, and 
- their caregivers! Youth Area. Drop-in\; no registration required. Every we
- ek through Dec 16\, 2026.\n\nSources: Vermont Public
-LOCATION:Fletcher Free Library\, 235 College St
-URL:https://www.vermontpublic.org/vermont-events-calendar/event/stories-am
- p-songs-for-library-littles-04-09-2026-23-14-51
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:KCP Presents: Choir of Clare College
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:b200af2df097841452ae869d0e3c4e@vermont-events
 DESCRIPTION:Catamount Arts ST. JOHNSBURY – The KCP Presents Performing A
  rts Series will host an exquisite choral performance by the Choir of Clare
@@ -51,7 +21,7 @@ BEGIN:VEVENT
 SUMMARY:The Next Noel
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:447be7dea5ecb819007aef37864590@vermont-events
 DESCRIPTION:Delamata Designs THE NEXT NOEL A Hometown Holiday Concert Big 
  talent. Hometown heart. A whole lot of holiday magic! Get ready for an unf
@@ -64,7 +34,7 @@ BEGIN:VEVENT
 SUMMARY:The Speakeasy Series: The Olson Brothers + Shannon Roy
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:b13d67f3f1ea84e752d9acc155e7e4@vermont-events
 DESCRIPTION:Friends of Historic Memorial Hall Friends of Historic Memorial
   Hall's Speakeasy Series wraps up 2026 with an acoustic double bill. Dylan
@@ -78,7 +48,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Ho Ho Ho Down DJ Dance Party @ The Depot (21+)
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:03a7ac5ac9f78925c4e2570097eb12@vermont-events
 DESCRIPTION:The Depot Come celebrate the start of the Holidays and dance a
  t The Depot while DJ Lady Livy spins some great tunes on Friday December 1
@@ -92,7 +62,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Magic at Smuggs
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:00edfb4cffea7967737d7c13c7b155@vermont-events
 DESCRIPTION:Smugglers' Notch Resort December 18\, 2026 - January 1\, 2027 
  There's snow place like Smuggs for the holidays! Gather your family and ce
@@ -105,7 +75,7 @@ BEGIN:VEVENT
 SUMMARY:Tribe Free Trial Week at Upper Valley Aquatic Center
 DTSTART:20261218T050000
 DTEND:20261218T200000
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:67eb49ebd860f7faa38b00da7bd25a@vermont-events
 DESCRIPTION:Join us December 14–December 18 and take advantage of our fr
  ee trial opportunities! Stop by the Welcome Desk to sign up. TRIBEKIDS: Fr
@@ -119,7 +89,7 @@ BEGIN:VEVENT
 SUMMARY:Film: "Mary Oliver: Saved by the Beauty of the World"
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:eb0358a6cb51bcf3e5379c90664163@vermont-events
 DESCRIPTION:Billings Farm & Museum Pulitzer Prize-winning poet Mary Oliver
   found wonder in the ordinary: a grasshopper\, a wild goose\, a morning wa
@@ -133,7 +103,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Market Special
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:b0ce23d1fb142d5bdc3d1b3fb70ae3@vermont-events
 DESCRIPTION:Capital City Farmers Market Join us for our special Holiday Ma
  rket! 40+ local vendors bringing you the best central Vermont has to offer
@@ -146,7 +116,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Markets
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:5aa34d6d0bbbb755db928dcd0eba9d@vermont-events
 DESCRIPTION:Farmers Market 9 am - 1230 pm Shop Local Support Local Shop fo
  r your Holiday season with local vendors: produce\, prepared foods\, jewel
@@ -159,7 +129,7 @@ BEGIN:VEVENT
 SUMMARY:In a Pickle Rail Jam at Stratton
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:5728361e48ca019dbc798641fd6e5d@vermont-events
 DESCRIPTION:In a Pickle Rail Jam at Mountain Resort Grillo's Pickles and P
  arks bring back the In a Pickle Rail Jam for a second year on Saturday\, D
@@ -172,7 +142,7 @@ BEGIN:VEVENT
 SUMMARY:Kids Night Out
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:c20a703bf7f343bfc8d5b4a85463eb@vermont-events
 DESCRIPTION:New England Center for Circus Arts Dimly-lit restaurants and t
  alking about school? Boooring. How about a night time hangout with your fr
@@ -185,7 +155,7 @@ BEGIN:VEVENT
 SUMMARY:Light Up The Night Holiday Parade
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:466eebcba10637234718f6696c0ff7@vermont-events
 DESCRIPTION:Downtown The started in 2017 with just a few trucks. Today it 
  has become a huge community event in VT that many look forward to every ye
@@ -197,7 +167,7 @@ BEGIN:VEVENT
 SUMMARY:Shelburne Lights Winter Festival
 DTSTART:20261219T170000
 DTEND:20261219T200000
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:2b009324cd2de95afa829052b83707@vermont-events
 DESCRIPTION:Lights Winter Festival Experience Saturday\, December 19\, 5 t
  o 8 pm\, the second night of the festival (the first is December 12). The 
@@ -207,10 +177,23 @@ LOCATION:Experience Shelburne\, Shelburne\, VT
 URL:https://vermont.com/calendar/shelburne-lights-winter-festival-2/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Stories for a Winter's Eve
+DTSTART:20261219T150000
+DTEND:20261219T170000
+DTSTAMP:20261216T202112Z
+UID:b0be04f3edb4283c687526454db958@vermont-events
+DESCRIPTION:The Old Meeting House of East A quintessential Vermont holiday
+  tradition\, Stories for a Winter’s Eve returns to the Old Meeting House
+  for two shows\, 3:00 - 5:00 pm and 7:00 - 9:00 pm. The show features Mark
+  Nash\, Kathryn Blume\,...\n\nSources: Vermont.com
+LOCATION:Montpelier\, VT
+URL:https://vermont.com/calendar/stories-for-a-winters-eve/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Brattleboro Bal Folk: Intro Session & Dance Party
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:4706e3ed96bdf823d62a372c152069@vermont-events
 DESCRIPTION:Brattleboro Bal Folk 6-6:40 beginners' workshop 6:45-9 dance p
  arty Broad Brook Community Center\, 3940 Center Rd\, \, VT 05301 (just out
@@ -224,7 +207,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas Concert
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:ded49fa062fcbefc5775a9ca455fc7@vermont-events
 DESCRIPTION:Christ Our Savior Parish A by the Choir at Christ Our Savior P
  arish will be held on December 20\, 2026 at 4:00 pm. This year the choir w
@@ -237,7 +220,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Window Contest
 DTSTART:20261220T090000
 DTEND:20261220T200000
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:0dac5e58969a9f195a0c0ab71d37e5@vermont-events
 DESCRIPTION:Which holiday window display is best in downtown Burlington? T
  ake a stroll down the street and vote for your favorite! Look for the QR c
@@ -254,7 +237,7 @@ BEGIN:VEVENT
 SUMMARY:Santa Claus comes to Burke Mountain
 DTSTART:20261220T110000
 DTEND:20261220T130000
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:5f11069435836633467ad81e13e9ef@vermont-events
 DESCRIPTION:Burke Mountain Santa Claus will be visiting Burke Mountain on 
  Sunday\, December 20 from 11 am - 1 pm. He will be posing for photos and t
@@ -267,7 +250,7 @@ BEGIN:VEVENT
 SUMMARY:Santa Visits
 DTSTART:20261220T100000
 DTEND:20261220T140000
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:c29334f7d18d24975d9c633ecbc459@vermont-events
 DESCRIPTION:Say hello to Santa! Santa comes to town on Sundays to hear you
  r wishes and pose for photos. Supported by Community Bank. Media Sponsor: 
@@ -281,7 +264,7 @@ BEGIN:VEVENT
 SUMMARY:Snowflake Hunt
 DTSTART:20261220T110000
 DTEND:20261220T150000
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:265d23935b35ef90b229714012027a@vermont-events
 DESCRIPTION:Let the Snowflake Hunt begin! Start your adventure by picking 
  up a Snowflake Hunt board at Homeport\, then explore participating Marketp
@@ -297,7 +280,7 @@ BEGIN:VEVENT
 SUMMARY:Winter Solstice Party!
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:021a028aa797cdeb74be8b29d48b08@vermont-events
 DESCRIPTION:Smugglers' Notch Resort ❄️ Winter Solstice Party on the St
  ache Deck! Short day. Big celebration. Let the winter festivities begin! 
@@ -310,7 +293,7 @@ BEGIN:VEVENT
 SUMMARY:Christmas by Candlelight - Champlain Trio
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:3c083c52e9849909348631cc889bfe@vermont-events
 DESCRIPTION:Spruce Peak Arts Showtime: 7pm Celebrate the magic of the holi
  day season with the Champlain Trio in Christmas by Candlelight\, a festive
@@ -320,10 +303,24 @@ LOCATION:Spruce Peak Arts\, Stowe\, VT
 URL:https://vermont.com/calendar/christmas-by-candlelight-champlain-trio/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Italian Conversation Group
+DTSTART:20261224T120000
+DTEND:20261224T130000
+DTSTAMP:20261216T202112Z
+UID:330424a35203fe2f0548cad44736da@vermont-events
+DESCRIPTION:Esercitati a parlare italiano! Practice speaking the Italian l
+ anguage and meet others learning and native speakers. This group is best f
+ or those who can speak Italian in basic sentences\, at a minimum. Every we
+ ek through Dec 24\, 2026.\n\nSources: Vermont Public
+LOCATION:Fletcher Free Library\, 235 College St
+URL:https://www.vermontpublic.org/vermont-events-calendar/event/italian-co
+ nversation-group-04-09-2026-23-11-57
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:December Break Circus Camp
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:5515161cb89f5d9e3af1d1012f3b63@vermont-events
 DESCRIPTION:New England Center for Circus Arts Let your child run away wit
  h the circus and have the time of their life! At the New England Center fo
@@ -336,7 +333,7 @@ BEGIN:VEVENT
 SUMMARY:First Night North in St. Johnsbury
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:cd12ca06f07d80b43f8fde5f1c5b56@vermont-events
 DESCRIPTION:First Night North in Downtown Various events happening through
  out Downtown . Buttons can be purchased beginning December 1st by calling 
@@ -349,7 +346,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Eve Celebration at Stratton
 DTSTART:20261231T173000
 DTEND:20261231T200000
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:2cd441faf15035847606a1bd87b172@vermont-events
 DESCRIPTION:New Year's Eve Celebration at Mountain Resort 's New Year's Ev
  e has two ticketed parts at the Base Lodge. A family buffet dinner runs 5:
@@ -362,7 +359,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Eve Fireworks at Stratton
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:e54fe4f8367ceef30f3f0868f9e288@vermont-events
 DESCRIPTION:New Year's Eve Fireworks at Mountain Resort rings in 2027 with
   a torchlight parade down the mountain at 8:30 pm on Thursday\, December 3
@@ -375,7 +372,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Eve Guided Fireworks Hike at Stratton
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:813107edbc5ea888eea5ab3fbeb307@vermont-events
 DESCRIPTION:New Year's Eve Guided Fireworks Hike at Mountain Resort A guid
  ed snowshoe hike leaves the Courtyard on New Year's Eve and climbs to mid-
@@ -389,7 +386,7 @@ BEGIN:VEVENT
 SUMMARY:NEW YEAR’S ROCKIN’ EVE @ THE DEPOT W/ BARBIE N BONES! (21+)
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:971be5073c471ba13b436b4df0836c@vermont-events
 DESCRIPTION:The Depot 🎉🥂 ROCKIN’ EVE DANCE PARTY 2027! 🥂🎸 We
  ’re saying goodbye to 2026 and ringing in 2027 the only way we know how 
@@ -403,7 +400,7 @@ BEGIN:VEVENT
 SUMMARY:Noon-Year's Eve
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:1e4c3dfa450fa769461cfab726db3e@vermont-events
 DESCRIPTION:ECHO\, Leahy Center for Lake Champlain Join ECHO for a special
   family-friendly countdown celebration of the New Year with our balloon dr
@@ -415,7 +412,7 @@ BEGIN:VEVENT
 SUMMARY:Postcard Club
 DTSTART:20261231T100000
 DTEND:20261231T180000
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:e3ad5f54de6902525d793665e90d3b@vermont-events
 DESCRIPTION:Friday\, November 27 – Thursday\, December 31 The Postcard C
  lub is popping up at Daydream Art Supply\, inviting you to slow down and s
@@ -433,7 +430,7 @@ BEGIN:VEVENT
 SUMMARY:Winter Carnival
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:134fe46ba6e86879f01907f3d127e0@vermont-events
 DESCRIPTION:The Village Green Get ready for a magical on the Village Green
  ! It's family fun as we celebrate the season with lively music\, delicious
@@ -446,7 +443,7 @@ BEGIN:VEVENT
 SUMMARY:Ikon Pass Stoke Weekend at Stratton - January
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:13fef3885a0e70bc418fe942a8a5a8@vermont-events
 DESCRIPTION:Ikon Pass Stoke Weekend at - January Mountain Resort The secon
  d Ikon Pass Stoke Weekend at falls on New Year's weekend\, Friday through 
@@ -460,7 +457,7 @@ BEGIN:VEVENT
 SUMMARY:ENROLL NOW Sherlock Holmes for ages 9–13 at NEYT!
 DTSTART:20270103T120000
 DTEND:20270103T230000
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:3f19b75e40cb3a1a79eab3e5af8f17@vermont-events
 DESCRIPTION:What would happen if you took a bunch of Sherlock Holmes stori
  es\, threw them in a word blender\, added a cup of melodrama and two pitch
@@ -490,23 +487,23 @@ DESCRIPTION:What would happen if you took a bunch of Sherlock Holmes stori
  ally Audience Emails Program Schedules | Full TV listings for all channels
  \, sent monthly This Week | Weekly program highlights\, sent each weekend 
  Events | Upcoming Vermont Public events\, sent occasionally Station Update
- s | Sent occasionally Recently Added Swinging Epiphany Celebration Cathedr
- al Choirs and Guests - A Festival of Nine Lessons and Carols Winter Roots 
- Santa Claus is coming to town to read "The Night Before Christmas" to the 
- children! Stay Connected twitter instagram youtube bluesky facebook Vermon
- t Public is independent\, community-supported media\, serving Vermont with
-  trusted\, relevant and essential information. We share stories that bring
-  people together\, from every corner of our region. © 2026 Vermont Public
-  | 365 Troy Ave. Colchester\, VT 05446 Public Files: WVTI · WOXM · WVBA 
- · WVNK · WVTQ WVPR · WRVT · WOXR · WNCH · WVPA WVPS · WVXR · WETK 
- · WVTB · WVER WVER-FM · WVLR-FM · WBTN-FM For assistance accessing our
-  public files\, please contact hello@vermontpublic.org or call 802-655-945
- 1. ABOUT About Us Announcements Our Team Board of Directors Community Foru
- m Careers & Internships Vermont Public in Canada POLICIES & REPORTS Privac
- y Policy Ethics\, Editorial and Other Policies EEO Reports & Statement FCC
-  Applications Financial Information Contest Rules SUPPORT US Donate Now Up
- date Membership Philanthropy Legacy Giving Business Sponsorship Donate You
- r Car Vermont Public Passport\n\nSources: Vermont Public
+ s | Sent occasionally Recently Added NEYT’s Alumni Association Presents:
+  Hamlet Unrehearsed Alpha en Español Rutland (free Spanish-language Alpha
+  course) Burlington Vt Comic Con Champ's Legendary Creemees Winter Pop-Up 
+ Stay Connected twitter instagram youtube bluesky facebook Vermont Public i
+ s independent\, community-supported media\, serving Vermont with trusted\,
+  relevant and essential information. We share stories that bring people to
+ gether\, from every corner of our region. © 2026 Vermont Public | 365 Tro
+ y Ave. Colchester\, VT 05446 Public Files: WVTI · WOXM · WVBA · WVNK ·
+  WVTQ WVPR · WRVT · WOXR · WNCH · WVPA WVPS · WVXR · WETK · WVTB ·
+  WVER WVER-FM · WVLR-FM · WBTN-FM For assistance accessing our public fi
+ les\, please contact hello@vermontpublic.org or call 802-655-9451. ABOUT A
+ bout Us Announcements Our Team Board of Directors Community Forum Careers 
+ & Internships Vermont Public in Canada POLICIES & REPORTS Privacy Policy E
+ thics\, Editorial and Other Policies EEO Reports & Statement FCC Applicati
+ ons Financial Information Contest Rules SUPPORT US Donate Now Update Membe
+ rship Philanthropy Legacy Giving Business Sponsorship Donate Your Car Verm
+ ont Public Passport\n\nSources: Vermont Public
 URL:https://www.vermontpublic.org/vermont-events-calendar/event/enroll-now
  -sherlock-holmes-for-ages-9-13-at-neyt-14-12-2026-13-11-30
 END:VEVENT
@@ -514,7 +511,7 @@ BEGIN:VEVENT
 SUMMARY:Intro to Freestyle Teen Camp at Stratton
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:2924bb82320045d1092b5e9bbd8d17@vermont-events
 DESCRIPTION:Intro to Freestyle Teen Camp at Mountain Resort A two-day terr
  ain park camp for skiers and snowboarders ages 11 to 17 who ride at an int
@@ -527,7 +524,7 @@ BEGIN:VEVENT
 SUMMARY:Brattleboro Festival of Miniatures
 DTSTART:20270110T090000
 DTEND:20270110T200000
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:3c5cc35827d00eaff34f53d153d5a9@vermont-events
 DESCRIPTION:The Brattleboro Festival of Miniatures brings local artists an
  d makers together to create a free and accessible townwide miniatures exhi
@@ -557,23 +554,23 @@ DESCRIPTION:The Brattleboro Festival of Miniatures brings local artists an
  Audience Emails Program Schedules | Full TV listings for all channels\, se
  nt monthly This Week | Weekly program highlights\, sent each weekend Event
  s | Upcoming Vermont Public events\, sent occasionally Station Updates | S
- ent occasionally Recently Added Swinging Epiphany Celebration Cathedral Ch
- oirs and Guests - A Festival of Nine Lessons and Carols Winter Roots ENROL
- L NOW Sherlock Holmes for ages 9–13 at NEYT! Stay Connected twitter inst
- agram youtube bluesky facebook Vermont Public is independent\, community-s
- upported media\, serving Vermont with trusted\, relevant and essential inf
- ormation. We share stories that bring people together\, from every corner 
- of our region. © 2026 Vermont Public | 365 Troy Ave. Colchester\, VT 0544
- 6 Public Files: WVTI · WOXM · WVBA · WVNK · WVTQ WVPR · WRVT · WOXR 
- · WNCH · WVPA WVPS · WVXR · WETK · WVTB · WVER WVER-FM · WVLR-FM ·
-  WBTN-FM For assistance accessing our public files\, please contact hello@
- vermontpublic.org or call 802-655-9451. ABOUT About Us Announcements Our T
- eam Board of Directors Community Forum Careers & Internships Vermont Publi
- c in Canada POLICIES & REPORTS Privacy Policy Ethics\, Editorial and Other
-  Policies EEO Reports & Statement FCC Applications Financial Information C
- ontest Rules SUPPORT US Donate Now Update Membership Philanthropy Legacy G
- iving Business Sponsorship Donate Your Car Vermont Public Passport\n\nSour
- ces: Vermont Public
+ ent occasionally Recently Added NEYT’s Alumni Association Presents: Haml
+ et Unrehearsed Alpha en Español Rutland (free Spanish-language Alpha cour
+ se) Burlington Vt Comic Con Champ's Legendary Creemees Winter Pop-Up Stay 
+ Connected twitter instagram youtube bluesky facebook Vermont Public is ind
+ ependent\, community-supported media\, serving Vermont with trusted\, rele
+ vant and essential information. We share stories that bring people togethe
+ r\, from every corner of our region. © 2026 Vermont Public | 365 Troy Ave
+ . Colchester\, VT 05446 Public Files: WVTI · WOXM · WVBA · WVNK · WVTQ
+  WVPR · WRVT · WOXR · WNCH · WVPA WVPS · WVXR · WETK · WVTB · WVER
+  WVER-FM · WVLR-FM · WBTN-FM For assistance accessing our public files\,
+  please contact hello@vermontpublic.org or call 802-655-9451. ABOUT About 
+ Us Announcements Our Team Board of Directors Community Forum Careers & Int
+ ernships Vermont Public in Canada POLICIES & REPORTS Privacy Policy Ethics
+ \, Editorial and Other Policies EEO Reports & Statement FCC Applications F
+ inancial Information Contest Rules SUPPORT US Donate Now Update Membership
+  Philanthropy Legacy Giving Business Sponsorship Donate Your Car Vermont P
+ ublic Passport\n\nSources: Vermont Public
 URL:https://www.vermontpublic.org/vermont-events-calendar/event/brattlebor
  o-festival-of-miniatures-14-09-2026-10-28-32
 END:VEVENT
@@ -581,7 +578,7 @@ BEGIN:VEVENT
 SUMMARY:Women's 3-Day Ski and Snowboard Camp at Stratton
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:84cba226a1a2b495e3278f51c35570@vermont-events
 DESCRIPTION:Women's 3-Day Ski and Snowboard Camp at Mountain Resort 's Mou
  ntain Sports School runs a three-day women's camp Monday through Wednesday
@@ -595,7 +592,7 @@ BEGIN:VEVENT
 SUMMARY:Grace Potter and The Trespassers
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:38fc8b6c336b691b7ec2492e50bc77@vermont-events
 DESCRIPTION:Paramount Theatre With her new album Trespasser\, Grace Potter
   introduces a beautifully unruly cast of characters who step into forbidde
@@ -608,7 +605,7 @@ BEGIN:VEVENT
 SUMMARY:Paula Poundstone
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:ed20295f9796c265d0a1b4f35e4ed3@vermont-events
 DESCRIPTION:Paramount Theatre Iconic comedian is known for her smart\, obs
  ervational humor and a spontaneous wit that has become the stuff of legend
@@ -621,7 +618,7 @@ BEGIN:VEVENT
 SUMMARY:Freezy Cheeks 5K Series - Black Flannel Brewing Co.
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:1983201c9c3f3d2e02efc6ca90009e@vermont-events
 DESCRIPTION:RunVermont Join RunVermont at Black Flannel Brewing Co. in Ess
  ex for the second race in their Freezy Cheeks 5K Series. The four-race ser
@@ -635,7 +632,7 @@ BEGIN:VEVENT
 SUMMARY:Convergence Project featuring Wanda Houston
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:d11858c992d319c03c25d4adbc4ba1@vermont-events
 DESCRIPTION:Retreat Farm The Convergence Project led by composer and piani
  st Eugene Uman\, and featuring vocalist Wanda Houston\, brings a blend of 
@@ -649,7 +646,7 @@ BEGIN:VEVENT
 SUMMARY:Tour De Moon
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:526214d9070dade7e8f4cf427b223b@vermont-events
 DESCRIPTION:Catamount Outdoor Family Center Experience the magic of a full
   noon night at the Catamount Community Forest with the Catamount Outdoor F
@@ -662,7 +659,7 @@ BEGIN:VEVENT
 SUMMARY:Sweat & Snuggles Exercise Class + Puppy Cuddles @ The Depot
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:543d4c0110143f85df533c90a93ac7@vermont-events
 DESCRIPTION:The Depot Come join us for a feel-good fitness fundraising eve
  nt featuring adoptable puppies courtesy of For The Love of Dogs Vermont at
@@ -676,7 +673,7 @@ BEGIN:VEVENT
 SUMMARY:Banff Film Festival 2027
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:f1c0d0d91c1196d68693133c569486@vermont-events
 DESCRIPTION:Skirack Discover the spirit of adventure with Skirack at the 2
  026/27 Banff Centre Mountain Film Festival World Tour stop in ! Event runs
@@ -689,7 +686,7 @@ BEGIN:VEVENT
 SUMMARY:Ikon Pass Stoke Weekend at Stratton - February
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:e54251166bf56c16ee44c5939bf46e@vermont-events
 DESCRIPTION:Ikon Pass Stoke Weekend at - February Mountain Resort The thir
  d Ikon Pass Stoke Weekend at runs Friday through Sunday\, February 5 to 7.
@@ -703,7 +700,7 @@ BEGIN:VEVENT
 SUMMARY:Freezy Cheeks 5K Series - Zero Gravity Brewing Co.
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:c5f8cea25e8a2d8ea7d53d163f69a7@vermont-events
 DESCRIPTION:RunVermont Join RunVermont at Zero Gravity Craft Brewery in fo
  r the third race in their Freezy Cheeks 5K Series. The four-race series th
@@ -717,7 +714,7 @@ BEGIN:VEVENT
 SUMMARY:Spanish Marathon
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:28de886bd48f4a9b50661ba3e09234@vermont-events
 DESCRIPTION:New England Language Academy Winter in Vermont is long\, and t
  he sun now clocks out before most of us do. Why not come out of it speakin
@@ -730,7 +727,7 @@ BEGIN:VEVENT
 SUMMARY:Zara Bode's Little Big Band
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:14c97cd160137cc3178f2fd8fb8434@vermont-events
 DESCRIPTION:Retreat Farm Zara Bode’s Little Big Band performs classic Am
  erican swing to delight the ears\, eyes and feet. Inspired by the American
@@ -743,7 +740,7 @@ BEGIN:VEVENT
 SUMMARY:Heavy Pour Band @ The Depot (21+)
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:f2f44a98313aedb0317314b531d2b2@vermont-events
 DESCRIPTION:The Depot Come down to The Depot on February 13th (rescheduled
   from Nov 7th) to dance to live music by Heavy Pour Band! $10 Cover Charge
@@ -756,7 +753,7 @@ BEGIN:VEVENT
 SUMMARY:105th annual Harris Hill Ski Jump
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:3a1266e3092c33cf35fe7d29d71769@vermont-events
 DESCRIPTION:Harris Hill Ski Jump Watch up to 40+ of the world’s top up a
  nd coming ski jumpers from the US and Europe who will compete this year at
@@ -769,7 +766,7 @@ BEGIN:VEVENT
 SUMMARY:Midweek Bootscoot: High Beginner & Improver Line Dancing
 DTSTART:20270224T180000
 DTEND:20270224T200000
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:5a67f15d3afb76a9cacd24f009ae8f@vermont-events
 DESCRIPTION:Midweek Bootscoot is Country's Best VT's High Beginner & Impro
  ver line dance night\, every Wednesday from 6 to 8 PM at On Tap Bar & Gril
@@ -786,7 +783,7 @@ BEGIN:VEVENT
 SUMMARY:SHAPE & SHADOW: Animations by Hayley Morris
 DTSTART:20270224T130000
 DTEND:20270224T170000
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:a0048ddec6ed1fd5468699d9e53c9f@vermont-events
 DESCRIPTION:December 3\, 2026 – March 1\, 2027 Opening Reception: Decemb
  er 12\, 5:30–7pm Animation Master Class: January 9\, 2027\, 12-3:30 p.m.
@@ -810,7 +807,7 @@ BEGIN:VEVENT
 SUMMARY:Ikon Pass Stoke Weekend at Stratton - March
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:ed9d35f43b232138c9962c57a5ddf5@vermont-events
 DESCRIPTION:Ikon Pass Stoke Weekend at - March Mountain Resort The fourth 
  and final Ikon Pass Stoke Weekend of the season at runs Friday through Sun
@@ -824,7 +821,7 @@ BEGIN:VEVENT
 SUMMARY:Experience Queen with Jesse Agan LIVE @ The Double E Theater
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:f4eb6fe2f0bb8480e83adc17ae28eb@vermont-events
 DESCRIPTION:The Double E Experience Queen returns to The Double E in Essex
  \, VT on March 13\, 2027! (Fun fact: This is also Jesse's 30th birthday!) 
@@ -838,7 +835,7 @@ BEGIN:VEVENT
 SUMMARY:#Shred4Nate Memorial Alpine Race at Stratton
 DTSTART:20270313T083000
 DTEND:20270313T160000
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:fe228df93781690c39fd5df423a5a7@vermont-events
 DESCRIPTION:#Shred4Nate Memorial Alpine Race at Mountain Resort The ninth 
  annual #Shred4Nate Memorial Alpine Race takes place at on Saturday\, March
@@ -852,7 +849,7 @@ BEGIN:VEVENT
 SUMMARY:Freezy Cheeks 5K Series - Switchback Brewing Co.
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:b2a9fbcc3bdc80c1b9c308b8027b56@vermont-events
 DESCRIPTION:RunVermont Join RunVermont at Switchback Brewing Co. in for th
  e fourth and final race in their Freezy Cheeks 5K Series. The four-race se
@@ -866,7 +863,7 @@ BEGIN:VEVENT
 SUMMARY:Music in the North Barn: Samirah Evans
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:30bda0e0e288338a7980981ad55a38@vermont-events
 DESCRIPTION:Retreat Farm Presenting a tasty assortment of Jazz\, Roots\, B
  lues\, Folk\, R&B\, and a whole lot of New Orleans Spice. Prepare to dance
@@ -879,7 +876,7 @@ BEGIN:VEVENT
 SUMMARY:HOMESICK at Stratton
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:82f157ff24d54dbc31dcb158e6f40f@vermont-events
 DESCRIPTION:HOMESICK at Mountain Resort HOMESICK\, produced by East Street
   Archives and \, returns March 19 to 21\, 2027\, as a weekend of snowboard
@@ -892,7 +889,7 @@ BEGIN:VEVENT
 SUMMARY:Half Marathon Unplugged
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:140bc41e976e58ca578c6bb38059f1@vermont-events
 DESCRIPTION:RunVermont With a half marathon\, 2-person relay\, and virtual
   options there is something for every runner (and plenty of fun frills)! T
@@ -905,7 +902,7 @@ BEGIN:VEVENT
 SUMMARY:The Furious Bongos Play Zappa
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:65deae8e045ddd02fed93c76324084@vermont-events
 DESCRIPTION:The Double E Theater Frank Zappa’s music is no place to fake
   it. The Furious Bongos bring their gloriously twisted take on his catalog
@@ -918,7 +915,7 @@ BEGIN:VEVENT
 SUMMARY:M&T Bank Vermont City Marathon and Relay
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:887e95197c9a3327856070891aae63@vermont-events
 DESCRIPTION:RunVermont Join in on the fun at the M&T Bank Vermont City Mar
  athon & Relay\, Vermont's largest single-day sporting event\, held every M
@@ -931,7 +928,7 @@ BEGIN:VEVENT
 SUMMARY:Grafton Fire & Rescue Fall Foliage Sale
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271010
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:b303d66805921ffec01f209d89516a@vermont-events
 DESCRIPTION:Fire & Rescue Fall Foliage Sale Fire & Rescue 46th Annual Volu
  nteer Fire Department & Rescue Squad Fundraising Event. This event spans t
@@ -944,7 +941,7 @@ BEGIN:VEVENT
 SUMMARY:Weekly Beginner West African Djembe Classes
 DTSTART:20301218T190000
 DTEND:20301218T203000
-DTSTAMP:20261216T050549Z
+DTSTAMP:20261216T202112Z
 UID:06f2e6a876e7c048e80cdf2d0025e7@vermont-events
 DESCRIPTION:Celebrating 30 years of ethnic hand percussion\, Drum Journeys
   of Earth welcomes all members of the community to join their classes in e
