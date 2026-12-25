@@ -8,7 +8,7 @@ BEGIN:VEVENT
 SUMMARY:NEYT Presents: A Midsummer Night's Dream
 DTSTART:20261220T140000
 DTEND:20261220T160000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:85c1f7cb5065ab8c32c1c483d6b80c@vermont-events
 DESCRIPTION:This December\, New England Youth Theatre’s Junior and Senio
  r Companies bring Shakespeare’s A Midsummer Night’s Dream to the stage
@@ -28,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:Return to Seymour Street
 DTSTART:20261220T143000
 DTEND:20261220T163000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:47c3146ec23030aafa92ffa6cda5a6@vermont-events
 DESCRIPTION:This holiday come home to Seymour Street. A heartwarming comed
  y where old flames\, family secrets\, and one very grumpy ghost collide. G
@@ -50,10 +50,10 @@ URL:https://www.vermontpublic.org/vermont-events-calendar/event/return-to-
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blue Sundays SPECIAL TIME THIS WEEK 4-6PM
-DTSTART:20261224T160000
-DTEND:20261224T180000
-DTSTAMP:20261224T175017Z
-UID:7825641cb5a0329113a9d44378587b@vermont-events
+DTSTART:20261225T160000
+DTEND:20261225T180000
+DTSTAMP:20261225T175118Z
+UID:cb3d8efeb27eebe09844d35aa7408e@vermont-events
 DESCRIPTION:Vineyard Runs through February 21\, 2028. Wine & Jazz Sundays 
  4-6PM 12/20 / Free Journey through the many eras of American Jazz music pe
  rformed by a rotating cast of some of Vermont's best musicians\, anchored.
@@ -64,10 +64,10 @@ URL:https://vermont.com/calendar/blue-sundays-special-time-this-week-4-6pm
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Brattleboro Festival of Miniatures
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-DTSTAMP:20261224T175017Z
-UID:95958b367e015d89cd9b39ed410168@vermont-events
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+DTSTAMP:20261225T175118Z
+UID:88825bb190ac1ccf8f453f120916b4@vermont-events
 DESCRIPTION:Festival of Miniatures Downtown Runs through January 10\, 2027
  . Festival of Miniatures November 27 to January 10 Free and open to all 24
  /7 ~ 90 Store Windows ~ Magical Miniature Scenes ~ Model Trains ~ Pop-Up A
@@ -76,24 +76,11 @@ LOCATION:Downtown Brattleboro\, Brattleboro\, VT
 URL:https://vermont.com/calendar/brattleboro-festival-of-miniatures/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Christmas Eve
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-DTSTAMP:20261224T175017Z
-UID:d4282905733541eff4b49e265d6652@vermont-events
-DESCRIPTION:Smugglers' Notch Resort 6:30 pm - Santa’s Arrival & Firework
- s Join Jammin’ Sam at the Gazebo for rounds of holiday carols and watch 
- for the arrival of that kindly old gentleman from the North. Enjoy a spect
- acular visual...\n\nSources: Vermont.com
-LOCATION:Smugglers' Notch Resort\, Jeffersonville\, VT
-URL:https://vermont.com/calendar/christmas-eve/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Farm Fashion
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-DTSTAMP:20261224T175017Z
-UID:0561954c1acc080f88781d09ce5bdb@vermont-events
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+DTSTAMP:20261225T175118Z
+UID:cf76545164527ddb1e08146949e80f@vermont-events
 DESCRIPTION:Billings Farm & Museum Runs through January 31\, 2027. Explore
   how agricultural workwear shaped contemporary style. From function on the
   farm to runways\, concert stages\, and everyday wardrobes\, discover how 
@@ -103,10 +90,10 @@ URL:https://vermont.com/calendar/farm-fashion/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Holiday Magic at Smuggs
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-DTSTAMP:20261224T175017Z
-UID:6bd25c9af5e41ff6dff76845685125@vermont-events
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+DTSTAMP:20261225T175118Z
+UID:b68bf382fce484bbe855abb1ee40f2@vermont-events
 DESCRIPTION:Smugglers' Notch Resort December 18\, 2026 - January 1\, 2027 
  There's snow place like Smuggs for the holidays! Gather your family and ce
  lebrate the most wonderful time of the year with festive traditions\, snow
@@ -116,10 +103,10 @@ URL:https://vermont.com/calendar/holiday-magic-at-smuggs/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:INTO THE LIGHT CELLAR exhibit
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-DTSTAMP:20261224T175017Z
-UID:c30a57e6aefdecdcb7e0f07429e2cb@vermont-events
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+DTSTAMP:20261225T175118Z
+UID:29e119686103ade82904cb2c864551@vermont-events
 DESCRIPTION:Public Library Runs through February 27\, 2027. INTO THE LIGHT
   CELLAR presents a collection of photographs by noted Vermont photographer
  \, Suzanne Opton taken in \, VT in the early 1970s. Details: INTO THE...\n
@@ -128,25 +115,11 @@ LOCATION:Chelsea Public Library\, Chelsea\, VT
 URL:https://vermont.com/calendar/into-the-light-cellar-exhibit/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Italian Conversation Group
-DTSTART:20261224T120000
-DTEND:20261224T130000
-DTSTAMP:20261224T175017Z
-UID:330424a35203fe2f0548cad44736da@vermont-events
-DESCRIPTION:Esercitati a parlare italiano! Practice speaking the Italian l
- anguage and meet others learning and native speakers. This group is best f
- or those who can speak Italian in basic sentences\, at a minimum. Every we
- ek through Dec 24\, 2026.\n\nSources: Vermont Public
-LOCATION:Fletcher Free Library\, 235 College St
-URL:https://www.vermontpublic.org/vermont-events-calendar/event/italian-co
- nversation-group-04-09-2026-23-11-57
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Natural Wonders
-DTSTART:20261224T103000
-DTEND:20261224T105000
-DTSTAMP:20261224T175017Z
-UID:6944d3a1ffbd2888d4069e5a8085ab@vermont-events
+DTSTART:20261225T103000
+DTEND:20261225T105000
+DTSTAMP:20261225T175118Z
+UID:a279b5528371827012b374692f4537@vermont-events
 DESCRIPTION:VINS Nature Center Runs through January 31\, 2027. 10:30 AM - 
  10:50 AM Join us on a journey of discovery through the wonders of the natu
  ral world. Designed for families with young children\, this short...\n\nSo
@@ -156,10 +129,10 @@ URL:https://vermont.com/calendar/natural-wonders/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Postcard Club
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-DTSTAMP:20261224T175017Z
-UID:b3ba5b75916c4330091646ba691895@vermont-events
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+DTSTAMP:20261225T175118Z
+UID:2d3bfedbe9b6328d63493060bd9af5@vermont-events
 DESCRIPTION:Church Street Marketplace Runs through December 31\, 2026. The
   is popping up at Daydream Art Supply\, inviting you to slow down and send
   a little snail mail joy. Pick between two holiday postcards...\n\nSources
@@ -169,10 +142,10 @@ URL:https://vermont.com/calendar/postcard-club/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Raptor Feeding Time
-DTSTART:20261224T140000
-DTEND:20261224T143000
-DTSTAMP:20261224T175017Z
-UID:29fc7311a841422aced39ac0f9ebe7@vermont-events
+DTSTART:20261225T140000
+DTEND:20261225T143000
+DTSTAMP:20261225T175118Z
+UID:2439b652904b9e95b3dbfef58f3cb8@vermont-events
 DESCRIPTION:VINS Nature Center Runs through January 31\, 2027. 2 PM - 2:30
   PM Join our raptor care-givers for feeding time! Learn about the habits a
  nd history of each of the resident raptors at VINS as you...\n\nSources: V
@@ -182,10 +155,10 @@ URL:https://vermont.com/calendar/raptor-feeding-time/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Raptors Up Close
-DTSTART:20261224T110000
-DTEND:20261224T113000
-DTSTAMP:20261224T175017Z
-UID:442a18b6e0087bbe3b40a75acf06b8@vermont-events
+DTSTART:20261225T110000
+DTEND:20261225T113000
+DTSTAMP:20261225T175118Z
+UID:0625461dd651f460241d4f31d2ce3c@vermont-events
 DESCRIPTION:VINS Nature Center Runs through January 31\, 2027. 11 AM - 11:
  30 AM Take flight with us on an unforgettable experience! We’ll show you
   the unique nature of some of the world’s most highly skilled...\n\nSour
@@ -195,10 +168,10 @@ URL:https://vermont.com/calendar/raptors-up-close/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rehab in Action
-DTSTART:20261224T135000
-DTEND:20261224T140000
-DTSTAMP:20261224T175017Z
-UID:e78b843b37eec6e8b71243fa057991@vermont-events
+DTSTART:20261225T135000
+DTEND:20261225T140000
+DTSTAMP:20261225T175118Z
+UID:7c635074a74f27f605b1eb61eb45e0@vermont-events
 DESCRIPTION:VINS Nature Center Runs through January 31\, 2027. 1:50 PM - 2
  :00 PM Ever wonder what happens to injured birds that are brought to VINS
  \, and how our staff care for them? This 7-minute video will take...\n\nSo
@@ -208,10 +181,10 @@ URL:https://vermont.com/calendar/rehab-in-action/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rolling down the Tracks: Holiday Trains!
-DTSTART:20261224T140000
-DTEND:20261224T163000
-DTSTAMP:20261224T175017Z
-UID:557e221a7d0a30b2180e221f975ac2@vermont-events
+DTSTART:20261225T140000
+DTEND:20261225T163000
+DTSTAMP:20261225T175118Z
+UID:7931b6061b8439b687acb6df9f3f1f@vermont-events
 DESCRIPTION:Henry Sheldon Museum Runs through January 2\, 2027. The trains
   are rolling down the tracks! Friday\, November 27 - Saturday\, January 2 
  HSM Train Schedule: Wednesdays: 2 pm - 4:30 pm Thursdays: 10:30 am - 1 pm 
@@ -221,10 +194,10 @@ URL:https://vermont.com/calendar/rolling-down-the-tracks-holiday-trains/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Songbird Aviary Tour
-DTSTART:20261224T123000
-DTEND:20261224T125000
-DTSTAMP:20261224T175017Z
-UID:ea6aa61acdee68d5b6f6e26cf0a8ed@vermont-events
+DTSTART:20261225T123000
+DTEND:20261225T125000
+DTSTAMP:20261225T175118Z
+UID:22cfc42c9f64135b58861c2782ebe2@vermont-events
 DESCRIPTION:VINS Nature Center Runs through January 31\, 2027. 12:30 PM - 
  12:50 PM Spend some time in the Songbird Aviary! Our docents will familiar
  ize you with this special group of birds and point out the...\n\nSources: 
@@ -233,62 +206,10 @@ LOCATION:VINS Nature Center\, Quechee\, VT
 URL:https://vermont.com/calendar/songbird-aviary-tour/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Vermont Reindeer Visit
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-DTSTAMP:20261224T175017Z
-UID:37ddaae19894af5f799c5524afa4ea@vermont-events
-DESCRIPTION:Smugglers’ Notch Resort Meet Dasher & Cupid from the Vermont
-  Reindeer Farm\, before they trek to the North Pole to help Santa! The Ver
- mont Reindeer Farm will be bringing Cupid and Dasher to Smuggs. The reinde
- er live on...\n\nSources: Vermont.com
-LOCATION:Smugglers’ Notch Resort\, Jeffersonville\, VT
-URL:https://vermont.com/calendar/vermont-reindeer-visit/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Very Eric Carle Exhibit
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-DTSTAMP:20261224T175017Z
-UID:db2a43b5f71601c7be58240fb1e2c9@vermont-events
-DESCRIPTION:ECHO\, Leahy Center for Lake Champlain Runs through January 18
- \, 2027. September 26-January 18 FREE with Admission or ECHO Membership At
-  this play-and-learn exhibit\, visitors step into the pages of Eric Carle
- ’s colorful picture books....\n\nSources: Vermont.com
-LOCATION:ECHO\, Leahy Center for Lake Champlain\, Burlington\, VT
-URL:https://vermont.com/calendar/very-eric-carle-exhibit/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Welcome Blanket Project
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-DTSTAMP:20261224T175017Z
-UID:df6cccb3785774d3b48b92b9dd4ad8@vermont-events
-DESCRIPTION:Henry Sheldon Museum Runs through December 31\, 2026. Join the
-  Henry Sheldon Museum and students in Professor Carrie Anderson’s semina
- r Between Art\, Craft\, and Industry: Textiles and Migration in New Englan
- d to make a...\n\nSources: Vermont.com
-LOCATION:Henry Sheldon Museum\, Middlebury\, VT
-URL:https://vermont.com/calendar/welcome-blanket-project/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Winter Celebration on the Farm
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-DTSTAMP:20261224T175017Z
-UID:9a8a7d565dc0b6c6f0efe372f8e51d@vermont-events
-DESCRIPTION:Billings Farm & Museum Runs through January 3\, 2027. Step int
- o the wonder of a Victorian holiday as the farm is festively transformed w
- ith twinkling lights and evergreens. Explore the historic 1890 Farm Manage
- r’s House...\n\nSources: Vermont.com
-LOCATION:Billings Farm & Museum\, Woodstock\, VT
-URL:https://vermont.com/calendar/winter-celebration-on-the-farm/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:That’s Amore! Pizza and Calzone Cooking Class
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:fd9a4e80e08981a5221f154c616409@vermont-events
 DESCRIPTION:Corners Have fun creating your own pizzas! Though award-winnin
  g Chef Ted can teach you almost anything food related\, for this event he 
@@ -299,10 +220,49 @@ URL:https://vermont.com/calendar/thats-amore-pizza-and-calzone-cooking-cla
  ss/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Very Eric Carle Exhibit
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+DTSTAMP:20261225T175118Z
+UID:7e3b812d70512b08582976f7fde011@vermont-events
+DESCRIPTION:ECHO\, Leahy Center for Lake Champlain Runs through January 18
+ \, 2027. September 26-January 18 FREE with Admission or ECHO Membership At
+  this play-and-learn exhibit\, visitors step into the pages of Eric Carle
+ ’s colorful picture books....\n\nSources: Vermont.com
+LOCATION:ECHO\, Leahy Center for Lake Champlain\, Burlington\, VT
+URL:https://vermont.com/calendar/very-eric-carle-exhibit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Welcome Blanket Project
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+DTSTAMP:20261225T175118Z
+UID:22474e08ea1caea9793babf930aa29@vermont-events
+DESCRIPTION:Henry Sheldon Museum Runs through December 31\, 2026. Join the
+  Henry Sheldon Museum and students in Professor Carrie Anderson’s semina
+ r Between Art\, Craft\, and Industry: Textiles and Migration in New Englan
+ d to make a...\n\nSources: Vermont.com
+LOCATION:Henry Sheldon Museum\, Middlebury\, VT
+URL:https://vermont.com/calendar/welcome-blanket-project/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Winter Celebration on the Farm
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+DTSTAMP:20261225T175118Z
+UID:4c7dfc84c014770a30c0ddeb5eb908@vermont-events
+DESCRIPTION:Billings Farm & Museum Runs through January 3\, 2027. Step int
+ o the wonder of a Victorian holiday as the farm is festively transformed w
+ ith twinkling lights and evergreens. Explore the historic 1890 Farm Manage
+ r’s House...\n\nSources: Vermont.com
+LOCATION:Billings Farm & Museum\, Woodstock\, VT
+URL:https://vermont.com/calendar/winter-celebration-on-the-farm/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:AfroBeat & Deep House with DJ Lavilamod
 DTSTART:20261226T183000
 DTEND:20261226T210000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:a5c98d4b2f1ff36c17042971a04e2f@vermont-events
 DESCRIPTION:Vineyard AfroBeat & Deep House DJ Lavilamod 6:30 - 9:00 pm / F
  ree Global rhythms\, local wine\, and a beautiful Vermont evening. Rooted 
@@ -315,7 +275,7 @@ BEGIN:VEVENT
 SUMMARY:Champ’s Legendary Creemees Winter Pop-Up
 DTSTART:20261226T110000
 DTEND:20261226T163000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:8eb97f3993e07e12d2ccf9c66f4a3c@vermont-events
 DESCRIPTION:ECHO\, Leahy Center for Lake Champlain Runs through January 3
  \, 2027. Saturday\, December 26-Sunday\, January 3 11 am - 4:30 pm daily* 
@@ -328,7 +288,7 @@ BEGIN:VEVENT
 SUMMARY:Cider Saturday w/ Ryan Leddick
 DTSTART:20261226T160000
 DTEND:20261226T190000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:53f6f932c88acd3581589595980e46@vermont-events
 DESCRIPTION:Cider We're excited to welcome Ryan Leddick to our Cider Satur
  day Music Series on 12/26 from 4-7PM! Join us for a fun evening of live mu
@@ -341,7 +301,7 @@ BEGIN:VEVENT
 SUMMARY:Holidays at Hildene
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:2c6bf1515c10a5470ba4abdb275d5a@vermont-events
 DESCRIPTION:Hildene\, The Lincoln Family Home The Lincoln family home come
  s alive with the warmth\, beauty\, and traditions of the season in 1912. E
@@ -354,7 +314,7 @@ BEGIN:VEVENT
 SUMMARY:Night Canvas
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:5ad36103ba6c5e41814058404dd04d@vermont-events
 DESCRIPTION:Southern Vermont Arts Center Runs through January 10\, 2027. t
  ransforms the grounds of Southern Vermont Arts Center into an immersive ou
@@ -367,7 +327,7 @@ BEGIN:VEVENT
 SUMMARY:Reindeer LIVE
 DTSTART:20261226T110000
 DTEND:20261226T143000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:8babae46e9a1115acdb337a8921e60@vermont-events
 DESCRIPTION:ECHO\, Leahy Center for Lake Champlain 11 am-2:30 pm Presentat
  ion times: 11:30 am\, 12:30 pm\, 1:30 pm Free with Admission or ECHO Membe
@@ -380,7 +340,7 @@ BEGIN:VEVENT
 SUMMARY:Rid Your Pasta Performance Complex\, Cooking Class
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:7010133ec2abe605a1b192ff26bf41@vermont-events
 DESCRIPTION:Corners Have a cooking pasta party! You’ll have fun and lear
  n to cook at our mountain-top idyll. Chef Ted can teach almost anything cu
@@ -394,7 +354,7 @@ BEGIN:VEVENT
 SUMMARY:Songs to Fill the Air: Zach Nugent
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:aa6fba61bd04abcf912cf3f58986df@vermont-events
 DESCRIPTION:Lawson’s Finest Taproom Our concert series is back\, this Sa
  turday\, December 26th! Warm up your winter with cold beer and incredible 
@@ -407,7 +367,7 @@ BEGIN:VEVENT
 SUMMARY:Stark’s After Dark: Evan Jennison Band’s Boxing Day Special
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:f5a192fdf544a6432302dc27def699@vermont-events
 DESCRIPTION:Mad River Glen Come enjoy some Boxing Day Festivities with the
   Evan Jennison Band featuring Collin Craig\, Dan Ryan\, Paddy Donnelly and
@@ -420,7 +380,7 @@ BEGIN:VEVENT
 SUMMARY:Sun Mountain S’mores
 DTSTART:20261226T144500
 DTEND:20261226T154500
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:9ab160ce85de0dd0ef3b2dd85659ae@vermont-events
 DESCRIPTION:Bromley Mountain Gather ’round the fire and enjoy free s’m
  ores from 2:45-3:45pm in the courtyard. (Located to the left of the large 
@@ -432,7 +392,7 @@ BEGIN:VEVENT
 SUMMARY:An Evening of Bob Dylan
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:5b2018e002227aa876ed3f89e10f3e@vermont-events
 DESCRIPTION:Vineyard Doors 5PM / Show 6 PM | FREE TICKETS ADVANCE ONLY Bob
   Dylan has always been a favorite here at the vineyard. For a special even
@@ -445,7 +405,7 @@ BEGIN:VEVENT
 SUMMARY:Boots and Burgers Line Dancing with Jenna
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:391efb7bd542ce1b59f9e5b6857851@vermont-events
 DESCRIPTION:afterthoughts We’ve got twice the boots and twice the scoots
   this month with Line Dancing. Get your line dancing on before and after t
@@ -459,7 +419,7 @@ BEGIN:VEVENT
 SUMMARY:Dive into our Chowder and Crabcake Cooking Class
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:0c8f433887d9006c204ada8cf0ef4a@vermont-events
 DESCRIPTION:Hill In this hands-on class Chef Ted will instruct you how to 
  create a breadless ( and breathless!) scallop-crab cake\, plus prepare a f
@@ -473,7 +433,7 @@ BEGIN:VEVENT
 SUMMARY:Drop-In Arts and Crafts
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:0abf62542e053332c34cd3405181a4@vermont-events
 DESCRIPTION:Gathered & Made Runs through January 5\, 2027. Looking for an 
  art class in ? Gathered & Made is a vibrant creative studio and retail sho
@@ -486,7 +446,7 @@ BEGIN:VEVENT
 SUMMARY:Holidays at Hildene
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:c1beca8fa000b568ede51022673186@vermont-events
 DESCRIPTION:Hildene\, The Lincoln Family Home The Lincoln family home come
  s alive with the warmth\, beauty\, and traditions of the season in 1912. E
@@ -499,7 +459,7 @@ BEGIN:VEVENT
 SUMMARY:NFL Football Sunday
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:f23b47b2cdd5a5783ab7a13242f0c3@vermont-events
 DESCRIPTION:Switchback Brewing CO. Catch NFL football every Sunday at Swit
  chback on our big screen with house-smoked BBQ and drinks for every fan\, 
@@ -512,7 +472,7 @@ BEGIN:VEVENT
 SUMMARY:The Soufflé Also Rises and Apples in Pastry\, Cooking Class
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:04e5a77beb1f8da87c71916076bdf2@vermont-events
 DESCRIPTION:Corners Having owned a restaurant named Hemingway’s\, we cou
  ldn’t resist the title. Because we love cooking parties this is just one
@@ -526,7 +486,7 @@ BEGIN:VEVENT
 SUMMARY:Tuesday Tunes: The Balconiers
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:2a6e0052cfbde4b69d01b5883f1d12@vermont-events
 DESCRIPTION:Lawson’s Finest Taproom The Balconiers are an eclectic music
   trio consisting of George Petit\, John Rivers\, and Gaza Carr. Stop by Su
@@ -539,7 +499,7 @@ BEGIN:VEVENT
 SUMMARY:December Break Circus Camp
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:5515161cb89f5d9e3af1d1012f3b63@vermont-events
 DESCRIPTION:New England Center for Circus Arts Let your child run away wit
  h the circus and have the time of their life! At the New England Center fo
@@ -552,7 +512,7 @@ BEGIN:VEVENT
 SUMMARY:Dueling Pianos
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:573fc6b7b73e2e6fcf44b2f6d26983@vermont-events
 DESCRIPTION:Smugglers' Notch Resort 21 & older Get ready for a night of mu
  sic\, laughs\, and unforgettable energy! This interactive dueling piano sh
@@ -565,7 +525,7 @@ BEGIN:VEVENT
 SUMMARY:First Look at Nordic Peaks: Holiday Open House
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:86e694bd48836b8238b7aa95ba8716@vermont-events
 DESCRIPTION:Valley Real Estate Office in the Clocktower at Valley Spending
   the holidays on the mountain? Come get a first look at Nordic Peaks\, the
@@ -580,7 +540,7 @@ BEGIN:VEVENT
 SUMMARY:Sled Dogs LIVE
 DTSTART:20261228T100000
 DTEND:20261228T150000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:3b677a07cacb045f1e7ae0b1168fa1@vermont-events
 DESCRIPTION:ECHO\, Leahy Center for Lake Champlain 10 am-3 pm Presentation
   times: 10:30 am\, 11:30 am\, 1 pm\, 2 pm Free with Admission or ECHO Memb
@@ -593,7 +553,7 @@ BEGIN:VEVENT
 SUMMARY:Learn to Create Top-notch Veggie Dishes\, Cooking Class
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:542041a4802def5577286942995d90@vermont-events
 DESCRIPTION:Area Chamber With this event\, you will learn hands-on how to 
  prepare beautiful vegetable dishes. This is a perfect class for vegetarian
@@ -607,7 +567,7 @@ BEGIN:VEVENT
 SUMMARY:Night Loop
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:d96a51f42dc48436e9f31e89e9803f@vermont-events
 DESCRIPTION:Catamount Outdoor Family Center Runs through January 28\, 2027
  . Experience the magic of winter nights at Catamount! Join us for Nordic s
@@ -620,7 +580,7 @@ BEGIN:VEVENT
 SUMMARY:Winter Soiree at Barnstead Inn
 DTSTART:20261229T170000
 DTEND:20261229T200000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:bc9d60b3e49d58d979700d9362dc5e@vermont-events
 DESCRIPTION:The Barnstead Inn Get dressed up and enjoy an upscale evening 
  of live music\, cocktails\, delicious bites\, and great company in our bea
@@ -633,7 +593,7 @@ BEGIN:VEVENT
 SUMMARY:Name That Fish Stew! Cooking Class
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:6354753e7232b0e61fa8262d3a651d@vermont-events
 DESCRIPTION:Corners Learn skills to clean and combine fish\, shellfish\, a
  nd various vegetables for a delicious tasting New England seafood stew - a
@@ -646,7 +606,7 @@ BEGIN:VEVENT
 SUMMARY:Taconic Music New Year’s Family Concert
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:68fd45230020ed65f25e503d6a2b3c@vermont-events
 DESCRIPTION:Community Library Taconic Music welcomes the New Year with a j
  oyful\, interactive program for the whole family\, with music by Vivaldi\,
@@ -659,7 +619,7 @@ BEGIN:VEVENT
 SUMMARY:First Night North in St. Johnsbury
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:cd12ca06f07d80b43f8fde5f1c5b56@vermont-events
 DESCRIPTION:First Night North in Downtown Various events happening through
  out Downtown . Buttons can be purchased beginning December 1st by calling 
@@ -672,7 +632,7 @@ BEGIN:VEVENT
 SUMMARY:Glow into the New Year
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:5ffd88785025933a4a1e9512a3ecbe@vermont-events
 DESCRIPTION:ECHO\, Leahy Center for Lake Champlain Family Celebration at E
  CHO: Fireworks at 7 pm\, Home by Bedtime Buy your tickets here Bring frien
@@ -685,7 +645,7 @@ BEGIN:VEVENT
 SUMMARY:Highlight BTV
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:9cefce25bc31edf99bda5db4a848af@vermont-events
 DESCRIPTION:Waterfront Park Ring in 2027 with a city-wide celebration! Lit
  tle revelers sing along with Linda Bassick and countdown to noon year’s 
@@ -698,7 +658,7 @@ BEGIN:VEVENT
 SUMMARY:Highlight! Family-Friendly Comedy Shows
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:1dd36698618eb88ef11e86eb02fb76@vermont-events
 DESCRIPTION:Vermont Comedy Club Three family-friendly shows as a part of H
  ighlight ! DATE : Thu\, Dec 31st SHOWTIMES : 1:00pm\, 3:00pm & 5:00pm AGES
@@ -711,7 +671,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Eve Celebration at Stratton
 DTSTART:20261231T173000
 DTEND:20261231T200000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:2cd441faf15035847606a1bd87b172@vermont-events
 DESCRIPTION:New Year's Eve Celebration at Mountain Resort 's New Year's Ev
  e has two ticketed parts at the Base Lodge. A family buffet dinner runs 5:
@@ -724,7 +684,7 @@ BEGIN:VEVENT
 SUMMARY:New Year’s Eve Comedy Gala
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:36763cee10446c3d9716d4ae971a18@vermont-events
 DESCRIPTION:Vineyard Doors 7PM / Show 8PM (The evening is 21+) Advance: $1
  5 / Door: $20 Dying is easy\, comedy is hard. Spend New Year's Eve at Vine
@@ -736,7 +696,7 @@ BEGIN:VEVENT
 SUMMARY:New Year’s Eve Fireworks & Torchlight Parade
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:34e03a60ed91bf8db55395b4366d4c@vermont-events
 DESCRIPTION:Lincoln Peak Join us for the Torchlight Parade and Fireworks S
  how as we ring in the New Year! The parade will start on Spring Fling at 7
@@ -750,7 +710,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Eve Fireworks at Stratton
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:e54fe4f8367ceef30f3f0868f9e288@vermont-events
 DESCRIPTION:New Year's Eve Fireworks at Mountain Resort rings in 2027 with
   a torchlight parade down the mountain at 8:30 pm on Thursday\, December 3
@@ -763,7 +723,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Eve Guided Fireworks Hike at Stratton
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:813107edbc5ea888eea5ab3fbeb307@vermont-events
 DESCRIPTION:New Year's Eve Guided Fireworks Hike at Mountain Resort A guid
  ed snowshoe hike leaves the Courtyard on New Year's Eve and climbs to mid-
@@ -777,7 +737,7 @@ BEGIN:VEVENT
 SUMMARY:New Year’s Eve in the Bear Den
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:79473e8e7a4ec0e40a1af94b1fd489@vermont-events
 DESCRIPTION:The Bear Den It’s New Year’s Eve at Burke Mountain! Come t
  o the Bear Den for 80s/90s cover band\, Commando. Website: https://skiburk
@@ -789,7 +749,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Eve with Ray Harrington!
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:9434cf59827d8252e72c2ccf0c6042@vermont-events
 DESCRIPTION:Vermont Comedy Club Ring in the New Year with this RAY of suns
  hine! GREAT IF YOU ENJOY... Brian Regan\, Patton Oswalt SHOWS : Thu\, Dec 
@@ -802,7 +762,7 @@ BEGIN:VEVENT
 SUMMARY:NEW YEAR’S ROCKIN’ EVE @ THE DEPOT W/ BARBIE N BONES! (21+)
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:971be5073c471ba13b436b4df0836c@vermont-events
 DESCRIPTION:The Depot 🎉🥂 ROCKIN’ EVE DANCE PARTY 2027! 🥂🎸 We
  ’re saying goodbye to 2026 and ringing in 2027 the only way we know how 
@@ -816,7 +776,7 @@ BEGIN:VEVENT
 SUMMARY:New Years Eve
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:1460c51739a40565bde86db1633f35@vermont-events
 DESCRIPTION:Resort There’s no better place to ring in the New Year than 
  up here at ! Join us for one of our favorite traditions as we send off 202
@@ -829,7 +789,7 @@ BEGIN:VEVENT
 SUMMARY:Noon-Year's Eve
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:1e4c3dfa450fa769461cfab726db3e@vermont-events
 DESCRIPTION:ECHO\, Leahy Center for Lake Champlain Join ECHO for a special
   family-friendly countdown celebration of the New Year with our balloon dr
@@ -841,7 +801,7 @@ BEGIN:VEVENT
 SUMMARY:Nye Dj Dance Party W/Oh-J Freshhh
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:57533c4d19e2dbd2662ae7f6b07834@vermont-events
 DESCRIPTION:afterthoughts Add this to your New Year’s Eve plans- DJ OH-J
   FRESHHH is kicking us off into the new year with fresh jams\, old school 
@@ -853,7 +813,7 @@ BEGIN:VEVENT
 SUMMARY:Postcard Club
 DTSTART:20261231T100000
 DTEND:20261231T180000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:e3ad5f54de6902525d793665e90d3b@vermont-events
 DESCRIPTION:Friday\, November 27 – Thursday\, December 31 The Postcard C
  lub is popping up at Daydream Art Supply\, inviting you to slow down and s
@@ -871,7 +831,7 @@ BEGIN:VEVENT
 SUMMARY:River Fire 2026
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:a2dd0543f7c1159b5b82fa40b70c34@vermont-events
 DESCRIPTION:Drip Culture Infrared Saunas Ready to close out the year with 
  a little fire\, ice\, and community? For the third consecutive year\, Rive
@@ -884,7 +844,7 @@ BEGIN:VEVENT
 SUMMARY:Run/Walk to Highlight in Burlington
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:dff8dc6edf8f19fe9b4fddd8bce2f4@vermont-events
 DESCRIPTION:Run/Walk to Highlight in Highlight A scenic fun run or walk on
   the bike path to help finish 2026 on a healthy note and provide some posi
@@ -897,7 +857,7 @@ BEGIN:VEVENT
 SUMMARY:Start Making Sense: A Tribute to Talking Heads
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:37051d93cfa95ed8c707c23446d955@vermont-events
 DESCRIPTION:Higher Ground All Ages - If David Byrne is one of the geniuses
   of modern times\, then Start Making Sense is a tribute to genius. The mus
@@ -911,7 +871,7 @@ BEGIN:VEVENT
 SUMMARY:Taconic Music New Year’s Celebration Concert
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:44fcef9f4f8ccaee630ccc88718f71@vermont-events
 DESCRIPTION:The Inn at Ring in the New Year with the Taconic String Orches
  tra\, conducted by Ariel Rudiakov\, in the Celebration Barn at the Inn at 
@@ -925,7 +885,7 @@ BEGIN:VEVENT
 SUMMARY:Winter Carnival
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:134fe46ba6e86879f01907f3d127e0@vermont-events
 DESCRIPTION:The Village Green Get ready for a magical on the Village Green
  ! It's family fun as we celebrate the season with lively music\, delicious
@@ -938,7 +898,7 @@ BEGIN:VEVENT
 SUMMARY:First Day Hike at Owl’s Head in Groton
 DTSTART:20270101T090000
 DTEND:20270101T160000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:dbffad824ae36a9c5c1cb369444986@vermont-events
 DESCRIPTION:First Day Hike at Owl’s Head in Owls Head in State Forest HI
  GH USE TRAIL: This is a busy trail system\, especially on weekends between
@@ -951,7 +911,7 @@ BEGIN:VEVENT
 SUMMARY:First Day Hike: Little River State Park in Waterbury
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:c446e116e15f0b696ab068efb01416@vermont-events
 DESCRIPTION:First Day Hike: Little River State Park in Little River State 
  Park This is the official page for the 2027 First Day Hikes in Vermont. Al
@@ -964,7 +924,7 @@ BEGIN:VEVENT
 SUMMARY:First Day Walk at Button Bay State Park in Ferrisburgh
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:9e3f1c252908eb735a8f6f8f7c7342@vermont-events
 DESCRIPTION:First Day Walk at Button Bay State Park in Button Bay State Pa
  rk WelcomeButton Bay\, a 253-acre park\, is located on a bluff in along th
@@ -978,7 +938,7 @@ BEGIN:VEVENT
 SUMMARY:Ikon Pass Stoke Weekend at Stratton - January
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:13fef3885a0e70bc418fe942a8a5a8@vermont-events
 DESCRIPTION:Ikon Pass Stoke Weekend at - January Mountain Resort The secon
  d Ikon Pass Stoke Weekend at falls on New Year's weekend\, Friday through 
@@ -992,7 +952,7 @@ BEGIN:VEVENT
 SUMMARY:Live Music Aprés in Stark’s Pub: Brett Hughes
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:79a7e81acc1017adcc4be234409e46@vermont-events
 DESCRIPTION:Mad River Glen Brett Hughes is coming in to off the new year i
  n Stark’s Pub! Stop by around 2 PM\, say hello\, and help us start the y
@@ -1006,7 +966,7 @@ BEGIN:VEVENT
 SUMMARY:New Year’s Brunch at the Village Inn of Woodstock
 DTSTART:20270101T103000
 DTEND:20270101T123000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:888ac7ed157fd5712618c6936a3f63@vermont-events
 DESCRIPTION:New Year’s Brunch at the Village Inn of 41 Pleasant Street E
  njoy a beautiful candlelight brunch on New Year’s Day at the Village Inn
@@ -1019,7 +979,7 @@ BEGIN:VEVENT
 SUMMARY:Night School at Smugglers’ Notch
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:6b596e1e401decc47bdd117a8be07a@vermont-events
 DESCRIPTION:Smugglers' Notch Resort Looking for a fun way to spend a winte
  r evening on the snow? Whether you’re clipping into skis for the very fi
@@ -1032,7 +992,7 @@ BEGIN:VEVENT
 SUMMARY:The Bright Light Already Within
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:7c9db3877c13b1d76e6693316e009d@vermont-events
 DESCRIPTION:Unnamed Venue Blyss Yoga invites you to ✨ As winter invites 
  us to slow down\, join Jennifer Degen\, MA\, for two special gatherings ex
@@ -1044,7 +1004,7 @@ BEGIN:VEVENT
 SUMMARY:90th Birthday Party + Retro Day
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:20cd45429d680afdf71cd0e0c58de3@vermont-events
 DESCRIPTION:Bromley Mountain Celebrate nine decades of skiing on the Sun M
  ountain with a little trip down memory lane. Pull out your favorite vintag
@@ -1057,7 +1017,7 @@ BEGIN:VEVENT
 SUMMARY:Beary Magical New Year Family Celebration
 DTSTART:20270102T150000
 DTEND:20270102T190000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:e0e8100733a32f6fb058054c2d2b75@vermont-events
 DESCRIPTION:Vermont Teddy Bear Join us on Saturday January 2nd from 3pm to
   7pm for fun including: -Local Maverick -Face Painting -Hot Cocoa Bar -Col
@@ -1071,7 +1031,7 @@ BEGIN:VEVENT
 SUMMARY:NEYT’s Alumni Association Presents Hamlet Unrehearsed
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:db12d6a246d01f973665e05bc598ac@vermont-events
 DESCRIPTION:New England Youth Theatre 27 NEYT alumni. 24 hours to put on H
  amlet. Each actor has their own lines\, a few cues and a whole lot of trus
@@ -1085,7 +1045,7 @@ BEGIN:VEVENT
 SUMMARY:Shakespeare Unrehearsed: Hamlet
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:1664ecfdafb5ae797b8cd9c93530a5@vermont-events
 DESCRIPTION:New England Youth Theatre Join us for a one night only for an 
  NEYT Alumni performance of Hamlet...Unrehearsed! New England Youth Theatre
@@ -1098,7 +1058,7 @@ BEGIN:VEVENT
 SUMMARY:St. Johnsbury Winter Farmers’ Market
 DTSTART:20270102T100000
 DTEND:20270102T130000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:32ea0b079f93d2e3a0356214b1f24e@vermont-events
 DESCRIPTION:Winter Farmers’ Market Welcome Center Lots or local produce
  \, baked goods\, meats\, eggs\, poultry\, maple syrup\, hand crafts\, musi
@@ -1111,7 +1071,7 @@ BEGIN:VEVENT
 SUMMARY:Wilco with Danny & The Parts
 DTSTART:20270102T180000
 DTEND:20270102T200000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:258e1247c6345b197cfda584fa2c8b@vermont-events
 DESCRIPTION:Vineyard 6-8PM / Free RESERVATIONS Join us at the vineyard for
   an evening of music inspired by Wilco. Danny & The Parts\, Burlington nat
@@ -1123,7 +1083,7 @@ BEGIN:VEVENT
 SUMMARY:Winter Lights + Afternoon Date Movie
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:3e09eb491c7c044339cc02b997eee0@vermont-events
 DESCRIPTION:Pizzagalli Center for Art and Education Auditorium Join us for
   a screening of Oh Brother\, Where Art Thou? The Coen brothers (writer-dir
@@ -1137,7 +1097,7 @@ BEGIN:VEVENT
 SUMMARY:Women's Basketball vs Binghamton
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:338586b6d9d871ef18e1466d9d4aec@vermont-events
 DESCRIPTION:Patrick Gymnasium Cheer on the Catamounts as Vermont Women’s
   Basketball takes the court at Patrick Gym! Enjoy an afternoon of high-ene
@@ -1150,7 +1110,7 @@ BEGIN:VEVENT
 SUMMARY:Champ's Legendary Creemees Winter Pop-Up
 DTSTART:20270103T110000
 DTEND:20270103T163000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:306ef82f33240bb47d4481f8d61159@vermont-events
 DESCRIPTION:Make your holiday break a little sweeter with a treat from Cha
  mp’s Legendary Creemees! From Saturday\, December 26 through Sunday\, Ja
@@ -1171,7 +1131,7 @@ BEGIN:VEVENT
 SUMMARY:ENROLL NOW Sherlock Holmes for ages 9–13 at NEYT!
 DTSTART:20270103T120000
 DTEND:20270103T230000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:3f19b75e40cb3a1a79eab3e5af8f17@vermont-events
 DESCRIPTION:What would happen if you took a bunch of Sherlock Holmes stori
  es\, threw them in a word blender\, added a cup of melodrama and two pitch
@@ -1225,7 +1185,7 @@ BEGIN:VEVENT
 SUMMARY:First Look at Nordic Peaks: Site Tours
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:b1a2c9f6ff45ba6eec930d22e77a92@vermont-events
 DESCRIPTION:Valley Real Estate Office in the Clocktower at Valley Want to 
  see where Nordic Peaks is taking shape? Start your Sunday with a guided to
@@ -1239,7 +1199,7 @@ BEGIN:VEVENT
 SUMMARY:Holidays at Hildene
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:6403e6e045e6fadde48d9304f4f0df@vermont-events
 DESCRIPTION:Hildene\, The Lincoln Family Home The Lincoln family home come
  s alive with the warmth\, beauty\, and traditions of the season in 1912. E
@@ -1252,7 +1212,7 @@ BEGIN:VEVENT
 SUMMARY:Winter Lights + Afternoon Family Movie
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:15669c308248cf3c744dbcaf12ffdd@vermont-events
 DESCRIPTION:Pizzagalli Center for Art and Education Auditorium Bring the f
  amily for a screening of The Muppet Christmas Carol . The Muppets’ versi
@@ -1266,7 +1226,7 @@ BEGIN:VEVENT
 SUMMARY:Winter Detectives
 DTSTART:20270104T100000
 DTEND:20270104T160000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:e01d55bb39a03b4317a644dc56e64f@vermont-events
 DESCRIPTION:VINS Nature Center Runs through February 5\, 2027. Monday\, Ja
  nuary 4 - Friday\, February 5 10:00 AM - 4:00 PM Included with General Adm
@@ -1279,7 +1239,7 @@ BEGIN:VEVENT
 SUMMARY:Winter Lights: Drive-Around Night
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:a91f05ca20277ee55912ac12b72e72@vermont-events
 DESCRIPTION:Museum Runs through January 9\, 2027. Visitors follow a lead c
  ar in their own vehicles on a single loop through the miraculous light dis
@@ -1292,7 +1252,7 @@ BEGIN:VEVENT
 SUMMARY:LIVE MUSIC & PUB NIGHT Featuring Al’s Pals!
 DTSTART:20270106T170000
 DTEND:20270106T210000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:442ce55d9f1f16297dd0b6733b9363@vermont-events
 DESCRIPTION:Mad River Barn Join us in the upstairs pub for all your favori
  te Mad River Barn menu items with live music from Al’s Pals! Open for di
@@ -1305,7 +1265,7 @@ BEGIN:VEVENT
 SUMMARY:Sharing Our Stories (adults)
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:1e85e639e973d3b165e487fd3761dc@vermont-events
 DESCRIPTION:The HUB Runs through January 21\, 2027. Wednesdays\, January 6
  \, 13\, and 20\, 2027\, 11 a.m.-1 p.m.Thursdays\, January 7\, 14\, and 21
@@ -1318,7 +1278,7 @@ BEGIN:VEVENT
 SUMMARY:Men's Basketball vs UMass Lowell
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:d6608326e22b07771c4a4da54a22cb@vermont-events
 DESCRIPTION:Patrick Gymnasium Join the Catamounts at Patrick Gym for an ex
  citing matchup as Vermont Men’s Basketball defends home court! Experienc
@@ -1331,7 +1291,7 @@ BEGIN:VEVENT
 SUMMARY:RESCHEDLUED DATES. Please Read
 DTSTART:20270107T183000
 DTEND:20270107T203000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:457a887a47b873016f4af9fae201a8@vermont-events
 DESCRIPTION:Vineyard Runs through February 11\, 2027. Below for Paint & Si
  p Series with Jackie Rivers 6:30-8:30PM / Tickets $35 A Vineyard 4 part se
@@ -1343,7 +1303,7 @@ BEGIN:VEVENT
 SUMMARY:Riding with Researchers
 DTSTART:20270107T080000
 DTEND:20270107T160000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:166740823b8bfd0363e094edc97e47@vermont-events
 DESCRIPTION:VINS Nature Center Thursday\, January 7 (Make-up date: Friday
  \, January 8) Thursday\, January 28 (Make-up date: Friday\, January 29) 8 
@@ -1356,7 +1316,7 @@ BEGIN:VEVENT
 SUMMARY:Winter Wonders
 DTSTART:20270107T103000
 DTEND:20270107T110000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:fe899cb8c8feb106bc6f2a4fd6f13c@vermont-events
 DESCRIPTION:VINS Nature Center Thursday\, January 7 10:30 AM - 11:00 AM In
  cluded with General Admission Join us for winter play and discovery at VIN
@@ -1369,7 +1329,7 @@ BEGIN:VEVENT
 SUMMARY:Burlington Illuminated: Arecibo’s Message
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:bf6c7e1cf31345a1133e617e76b818@vermont-events
 DESCRIPTION:Illuminated: Arecibo’s Message 150 Church St A multi-media i
  nstallation inspired by an interstellar radio transmission sent into deep 
@@ -1382,7 +1342,7 @@ BEGIN:VEVENT
 SUMMARY:Le Caffé: Chamber music with a kick!
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:b99db625fb70f73d27b15fd800d288@vermont-events
 DESCRIPTION:Music Center Get your caffeine fix with this captivating progr
  am of Baroque works for soprano\, recorder\, flute\, strings and continuo 
@@ -1395,7 +1355,7 @@ BEGIN:VEVENT
 SUMMARY:Live Music Aprés in Stark’s Pub: Evan Jennison
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:fe5cc5f89ae0923cb46679a8dddc9e@vermont-events
 DESCRIPTION:Mad River Glen Thank you to Lawson’s Finest Liquids for help
  ing us to bring local musicians to play at the mountain\n\nSources: Vermon
@@ -1408,7 +1368,7 @@ BEGIN:VEVENT
 SUMMARY:Middlebury College: Charity & Sylvia Book Group
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:7a3537463f0deba7e3ff7eea378cc2@vermont-events
 DESCRIPTION:College: Charity & Sylvia Book Group Henry Sheldon Museum Runs
   through January 22\, 2027. Join fellow College students\, faculty\, and s
@@ -1422,7 +1382,7 @@ BEGIN:VEVENT
 SUMMARY:Sewing Basics: Stitch a Tote Bag
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:aaf10edb5afd9fa0c1781d690645cb@vermont-events
 DESCRIPTION:Gathered & Made If you’ve been meaning to learn how to sew -
   or you’ve had a sewing machine tucked away for years - this class is th
@@ -1435,7 +1395,7 @@ BEGIN:VEVENT
 SUMMARY:The Only Living Pickpocket in New York
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:c4db0f553abd54157ce62584b4f4ee@vermont-events
 DESCRIPTION:Catamount Arts Center Runs through January 16\, 2027. Friday\,
   January 8 through Thursday\, January 21Location:Catamount Arts Center115 
@@ -1448,7 +1408,7 @@ BEGIN:VEVENT
 SUMMARY:CommUNITY: Soul Food Saturday
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:6ecd4ae252b3875beb88ed65c0cd19@vermont-events
 DESCRIPTION:Community Library Soul Food Saturday\, presented by the Rutlan
  d Area NAACP and CommUNITY\, is a community potluck celebrating African Am
@@ -1461,7 +1421,7 @@ BEGIN:VEVENT
 SUMMARY:Film Screening of “Cookie Queens”
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:06a3d70ef1c1f8f72d0084b558b1d9@vermont-events
 DESCRIPTION:Billings Farm & Museum This film follows four determined Girl 
  Scouts through the excitement\, challenges\, and fierce competition of the
@@ -1474,7 +1434,7 @@ BEGIN:VEVENT
 SUMMARY:Hayley Morris Animation Workshop
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:55e7a20aea250f5fe7307a52720e89@vermont-events
 DESCRIPTION:Mad River Valley Arts In this hands-on workshop\, students wil
  l explore the creative process of artist and animator Hayley Morris\, gain
@@ -1487,7 +1447,7 @@ BEGIN:VEVENT
 SUMMARY:Intro to Freestyle Teen Camp at Stratton
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:2924bb82320045d1092b5e9bbd8d17@vermont-events
 DESCRIPTION:Intro to Freestyle Teen Camp at Mountain Resort A two-day terr
  ain park camp for skiers and snowboarders ages 11 to 17 who ride at an int
@@ -1500,7 +1460,7 @@ BEGIN:VEVENT
 SUMMARY:January Retreat - Writing for Your Life
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:ef4f69b1b8630b29153f12a45d6e98@vermont-events
 DESCRIPTION:Sweetwater Studios Join us for the opportunity to explore your
  self through gentle movement\, guided meditation\, mapping\, and journalin
@@ -1513,7 +1473,7 @@ BEGIN:VEVENT
 SUMMARY:Josh Panda Band
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:5bc6cffd1bff9c8a99e62b78c32a1d@vermont-events
 DESCRIPTION:afterthoughts Expect crazy vocals\, extreme shredding and a ni
  ght of unforgettable music. Vermont powerhouse vocalist and American Song 
@@ -1526,7 +1486,7 @@ BEGIN:VEVENT
 SUMMARY:Winter Tree Identification: Trees as Living Stories
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:1727a075e256269e89e11ea2a53662@vermont-events
 DESCRIPTION:North Branch Nature Center In this workshop we’ll use tree i
  dentification as a tool to come into a deeper relationship with our woody 
@@ -1540,7 +1500,7 @@ BEGIN:VEVENT
 SUMMARY:Winter Wildlife Tracking 101
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:b62d40212301863fc94640f5d111ea@vermont-events
 DESCRIPTION:North Branch Nature Center In this class\, you’ll be introdu
  ced to basic tracking skills and concepts such as clear print identificati
@@ -1553,7 +1513,7 @@ BEGIN:VEVENT
 SUMMARY:Brattleboro Festival of Miniatures
 DTSTART:20270110T090000
 DTEND:20270110T200000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:3c5cc35827d00eaff34f53d153d5a9@vermont-events
 DESCRIPTION:The Brattleboro Festival of Miniatures brings local artists an
  d makers together to create a free and accessible townwide miniatures exhi
@@ -1607,7 +1567,7 @@ BEGIN:VEVENT
 SUMMARY:Connor Young
 DTSTART:20270110T170000
 DTEND:20270110T190000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:cef63450bf7cf13ccbbd0424f9d4ff@vermont-events
 DESCRIPTION:Vineyard 5-7PM / Free is a Vermont-born trumpeter\, composer\,
   songwriter\, and educator whose work moves fluidly between jazz and folk.
@@ -1620,7 +1580,7 @@ BEGIN:VEVENT
 SUMMARY:Film Screening of “Cookie Queens”
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:610168ed997dd6d02c832a8e508cba@vermont-events
 DESCRIPTION:Billings Farm & Museum This film follows four determined Girl 
  Scouts through the excitement\, challenges\, and fierce competition of the
@@ -1633,7 +1593,7 @@ BEGIN:VEVENT
 SUMMARY:Intro to Improv Comedy - A Sunday Morning Miniseries
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:d6a1a33cacfa36d4173a6acd1470c8@vermont-events
 DESCRIPTION:Camp Meade Yes and…Come try Improv Comedy! A fun 4-week mini
   workshop series that is low stakes and happens in a super supportive envi
@@ -1647,7 +1607,7 @@ BEGIN:VEVENT
 SUMMARY:Women's 3-Day Ski and Snowboard Camp at Stratton
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:84cba226a1a2b495e3278f51c35570@vermont-events
 DESCRIPTION:Women's 3-Day Ski and Snowboard Camp at Mountain Resort 's Mou
  ntain Sports School runs a three-day women's camp Monday through Wednesday
@@ -1661,7 +1621,7 @@ BEGIN:VEVENT
 SUMMARY:Kingdom Trails Community Chat
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:9bc540866e776cd8e2635eafb71d99@vermont-events
 DESCRIPTION:Burke Area Chamber Community Chats are a time to ask questions
   and share ideas with the KT Staff and community! This will be a virtual e
@@ -1674,7 +1634,7 @@ BEGIN:VEVENT
 SUMMARY:Kinusaiga: Japanese Fabric Art
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:cfa40212ede7bd8f378f30c61044e2@vermont-events
 DESCRIPTION:Gathered & Made Back by popular demand! Discover the beautiful
   Japanese art of Kinusaiga\, a traditional textile craft that turns colorf
@@ -1687,7 +1647,7 @@ BEGIN:VEVENT
 SUMMARY:LIVE MUSIC & PUB NIGHT Featuring Clint Bierman!
 DTSTART:20270113T170000
 DTEND:20270113T210000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:f347e21d4ba1feedc0b739f17ecc76@vermont-events
 DESCRIPTION:Mad River Barn Join us in the upstairs pub for all your favori
  te Mad River Barn menu items with live music from Clint Bierman! Open for 
@@ -1701,7 +1661,7 @@ BEGIN:VEVENT
 SUMMARY:Mushroom Medicine
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:ca596e7ef5c5114f06e4b9d5425ecf@vermont-events
 DESCRIPTION:Farms Join herbalist Katherine Elmer to traverse the folk wisd
  om and modern scientific understanding of some common wild and cultivated 
@@ -1713,7 +1673,7 @@ BEGIN:VEVENT
 SUMMARY:Grace Potter and The Trespassers
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:38fc8b6c336b691b7ec2492e50bc77@vermont-events
 DESCRIPTION:Paramount Theatre With her new album Trespasser\, Grace Potter
   introduces a beautifully unruly cast of characters who step into forbidde
@@ -1726,7 +1686,7 @@ BEGIN:VEVENT
 SUMMARY:Wildlife Monitoring by Camera and Microphone (with Larry
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:240b9ebfcbca5583a72c868312ad97@vermont-events
 DESCRIPTION:North Branch Nature Center As ecosystems face unprecedented th
  reats from changes in land use and climate\, trail cameras and acoustic re
@@ -1740,7 +1700,7 @@ BEGIN:VEVENT
 SUMMARY:Art Amplified: Willverine
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:a24300559fcbe1352b2491b8213e27@vermont-events
 DESCRIPTION:BCA Center Turn up the volume on your evening at Art Amplified
   on Friday\, January 15 from 6:00--8:00PM at the BCA Center! Connect with 
@@ -1753,7 +1713,7 @@ BEGIN:VEVENT
 SUMMARY:Community Coffeehouse Concert Series
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:9887072307e2f549bf64c568c7c17b@vermont-events
 DESCRIPTION:St. Andrew's Episcopal Church Presented by St. Andrew’s Chur
  ch in partnership with Catamount ArtsLocation:St. Andrew's Episcopal Churc
@@ -1766,7 +1726,7 @@ BEGIN:VEVENT
 SUMMARY:Declaration of the Republic Celebration
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:b4dfdc9ade4276fe2166a3b8c70523@vermont-events
 DESCRIPTION:Museum Museum and the 250th Committee invite you to a celebrat
  ion of the 250th Anniversary of Vermont’s adoption of its Declaration of
@@ -1778,7 +1738,7 @@ BEGIN:VEVENT
 SUMMARY:Live Music Aprés in Stark’s Pub: Moondogs
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:9bcef9b393207d3c58e6a80466db6f@vermont-events
 DESCRIPTION:Mad River Glen Thank you to Lawson’s Finest Liquids for help
  ing us to bring local musicians to play at the mountain\n\nSources: Vermon
@@ -1790,7 +1750,7 @@ BEGIN:VEVENT
 SUMMARY:Torchlight Snowshoe
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:0e187bac61c1bea8f31f83eab4b6e5@vermont-events
 DESCRIPTION:Billings Farm & Museum Experience a winter evening on the farm
   with an after-hours adventure. Snowshoe\, ski\, or walk the torchlit Bill
@@ -1803,7 +1763,7 @@ BEGIN:VEVENT
 SUMMARY:Bayley-Hazen Biathlon Race #1
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:1acefeb025fde435765945726bc085@vermont-events
 DESCRIPTION:Craftsbury Outdoor Center Join us for on Saturday\, January 16
  th to give biathlon a try\, no matter your experience level! New to biathl
@@ -1816,7 +1776,7 @@ BEGIN:VEVENT
 SUMMARY:Breakfast is Served in Barnet
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:3c4d50dff2f7d07676c4b0e9c19df4@vermont-events
 DESCRIPTION:McIndoes Academy Event Center As a self-sustaining and all-inc
  lusive community center\, McIndoes Academy Community Center will continue 
@@ -1829,7 +1789,7 @@ BEGIN:VEVENT
 SUMMARY:Cider Saturday w/ MJT
 DTSTART:20270116T160000
 DTEND:20270116T190000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:471df837c15f537e200b9561995e82@vermont-events
 DESCRIPTION:Cider We're excited to welcome MJT to our Cider Saturday Music
   Series\, 1/16 from 4-7PM! Join us for a fun evening of live music and fre
@@ -1842,7 +1802,7 @@ BEGIN:VEVENT
 SUMMARY:“Every Day
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:ccf34de5786888b15889c6b42d5182@vermont-events
 DESCRIPTION:Community Library Every Day: Big and Small is the new document
  ary film by director Bess O’Brien that sheds light on Vermonters creatin
@@ -1855,7 +1815,7 @@ BEGIN:VEVENT
 SUMMARY:Farm Friends Play Club
 DTSTART:20270116T100000
 DTEND:20270116T140000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:58f8d005c2e39f6b563b6f4b7a1eaa@vermont-events
 DESCRIPTION:Billings Farm & Museum Join on Saturdays from January 16 - Feb
  ruary 17\, 10:00AM - 2:00PM! This is a welcoming\, hands-on\, and sensory-
@@ -1868,7 +1828,7 @@ BEGIN:VEVENT
 SUMMARY:Growing Beauty: A drawing workshop with Rachel Mirus
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:79eda68e8582360dd0861759d8c930@vermont-events
 DESCRIPTION:North Branch Nature Center We will use observational drawing t
  o explore a few of the many kinds of spirals\, branching patterns\, and fr
@@ -1882,7 +1842,7 @@ BEGIN:VEVENT
 SUMMARY:Korean BBQ: An Evening of Korean Cooking
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:3036e627fa362ab16fe462a716c541@vermont-events
 DESCRIPTION:Gathered & Made Join us for a delicious introduction to Korean
   BBQ\, where sizzling grilled meats\, bold marinades\, flavorful sauces\, 
@@ -1895,7 +1855,7 @@ BEGIN:VEVENT
 SUMMARY:Meet the Strings with Taconic Music
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:68c9293242e49a79e63962aa14ee78@vermont-events
 DESCRIPTION:Community Library Strings for Kids teachers and students demon
  strate the string instruments in an interactive performance. At the end\, 
@@ -1908,7 +1868,7 @@ BEGIN:VEVENT
 SUMMARY:Nocturnal Explorers
 DTSTART:20270116T170000
 DTEND:20270116T180000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:d742545be727822b6e2a0985ddc60e@vermont-events
 DESCRIPTION:VINS Nature Center Saturday\, January 16 / 5 PM - 6 PM $15 Gen
  eral Public / $12 VINS Members Register Today Experience the night through
@@ -1921,7 +1881,7 @@ BEGIN:VEVENT
 SUMMARY:Paula Poundstone
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:ed20295f9796c265d0a1b4f35e4ed3@vermont-events
 DESCRIPTION:Paramount Theatre Iconic comedian is known for her smart\, obs
  ervational humor and a spontaneous wit that has become the stuff of legend
@@ -1934,7 +1894,7 @@ BEGIN:VEVENT
 SUMMARY:Sun Mountain Smores
 DTSTART:20270116T144500
 DTEND:20270116T154500
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:551ec8a0863203568baf8eae99a7bf@vermont-events
 DESCRIPTION:Bromley Mountain Gather ’round the fire and enjoy free s’m
  ores from 2:45-3:45pm in the courtyard. (Located to the left of the large 
@@ -1946,7 +1906,7 @@ BEGIN:VEVENT
 SUMMARY:Workshop: Creating Acorn Creatures
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:5920598abf252bafc4657864d04b5b@vermont-events
 DESCRIPTION:In person at River Gallery School Taking inspiration from Davi
  d M. Bird’s wondrous Becorns \, now on view at BMAC\, this workshop for 
@@ -1959,7 +1919,7 @@ BEGIN:VEVENT
 SUMMARY:First Look at Nordic Peaks
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:39084f33c82074e506f759771c423f@vermont-events
 DESCRIPTION:Valley Real Estate Office in the Clocktower at Valley Wrap up 
  your ski day with us! Swing by after last chair for an après-ski open hou
@@ -1973,7 +1933,7 @@ BEGIN:VEVENT
 SUMMARY:Freezy Cheeks 5K Series - Black Flannel Brewing Co.
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:1983201c9c3f3d2e02efc6ca90009e@vermont-events
 DESCRIPTION:RunVermont Join RunVermont at Black Flannel Brewing Co. in Ess
  ex for the second race in their Freezy Cheeks 5K Series. The four-race ser
@@ -1987,7 +1947,7 @@ BEGIN:VEVENT
 SUMMARY:MLK Weekend at Sugarbush
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:5e754f4b6be03c83b2431155611ac8@vermont-events
 DESCRIPTION:Sugarbush Resort Join us this winter for \, filled with skiing
  \, riding\, and special events for all ages. With two mountains to explore
@@ -1999,7 +1959,7 @@ BEGIN:VEVENT
 SUMMARY:Sweater Felting: Embellish\, Repair & Upcycle
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:01de5e0ac970bfbb0a5e0d210debf0@vermont-events
 DESCRIPTION:Gathered & Made Bring a beloved sweater and transform it into 
  something entirely your own! In this hands-on felting class\, you'll learn
@@ -2012,7 +1972,7 @@ BEGIN:VEVENT
 SUMMARY:Wildlife Tracking Club Outing (@ Barre Town Forest)
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:76f7880924d17cc2b0b6ab755a4c2b@vermont-events
 DESCRIPTION:Barre Town Forest Explore with NBNC naturalists and fellow nat
  ure lovers in this monthly search of wildlife tracks and sign. Free! n\n\n
@@ -2025,7 +1985,7 @@ BEGIN:VEVENT
 SUMMARY:Community Mural: What Is Your Life’s Blueprint?
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:98f5123ec4d2b2e703b5286fe3e0b9@vermont-events
 DESCRIPTION:Lobby\, Alliot Student Center with Creative Commons Art Club A
  ll are welcome to contribute to this year’s celebratory mural and help p
@@ -2038,7 +1998,7 @@ BEGIN:VEVENT
 SUMMARY:Education in a Time of Propaganda
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:68cd08b738d863d6bb30578e785750@vermont-events
 DESCRIPTION:Roy Room\, Dion Family Student Center : From Exposing Falsehoo
  ds to Imagining Freedom with Stephon Boatwright\, PhD\, Assistant Professo
@@ -2051,7 +2011,7 @@ BEGIN:VEVENT
 SUMMARY:Education: the Purpose behind the Purpose
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:f3ade1ff97a039743ae49d6e65bbeb@vermont-events
 DESCRIPTION:Roy Room\, Dion Family Student Center with Trish Siplon\, PhD
  \, Dean’s Fellow for Development and Innovation\, Professor of Political
@@ -2063,7 +2023,7 @@ BEGIN:VEVENT
 SUMMARY:First Look at Nordic Peaks: MLK Day Site Tours
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:e0f71d7755a9ea46eac74868dedce2@vermont-events
 DESCRIPTION:Valley Real Estate Office in the Clocktower at Valley Up for t
  he long weekend? Make some time on MLK Day for a guided tour of the Nordic
@@ -2078,7 +2038,7 @@ BEGIN:VEVENT
 SUMMARY:I am Revolutionary
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:bca0462648b4ef644b947bff8146ae@vermont-events
 DESCRIPTION:Roy Room\, Dion Family Student Center with Porchea Tipton\, Co
  ordinator of Equity and Inclusion for Essex Westford School District The t
@@ -2091,7 +2051,7 @@ BEGIN:VEVENT
 SUMMARY:Making/Unmaking a Somebody
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:2442850ddb01994ee2bdcab9111be8@vermont-events
 DESCRIPTION:Roy Room\, Dion Family Student Center with Professor Jason Hir
  sch\, Sociology & Anthropology In his “What Is Your Life’s Blueprint
@@ -2104,7 +2064,7 @@ BEGIN:VEVENT
 SUMMARY:Men's Basketball vs Bryant
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:c585c40316bd019575324438cb4f06@vermont-events
 DESCRIPTION:Patrick Gymnasium Join the Catamounts at Patrick Gym for an ex
  citing matchup as Vermont Men’s Basketball defends home court! Experienc
@@ -2117,7 +2077,7 @@ BEGIN:VEVENT
 SUMMARY:MLK Convocation Keynote
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:7f2a34020e8ff8b588887b57587dc5@vermont-events
 DESCRIPTION:Roy Room\, Dion Family Student Center From Blueprints to Compu
  ter-aided Design: What’s King Got to Do With It? with Margaret Kent Bass
@@ -2130,7 +2090,7 @@ BEGIN:VEVENT
 SUMMARY:MLK Convocation Welcoming Remarks
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:0e3a67b1fda5ad01ad9795fb2a9e26@vermont-events
 DESCRIPTION:Roy Room\, Dion Family Student Center Welcoming Remarks with F
  r. David Cray\, SSE\, Vernita Weller\, M.A.R.\, M.A.T.\, Senior Success Ad
@@ -2143,7 +2103,7 @@ BEGIN:VEVENT
 SUMMARY:What Is Your Life’s Blueprint? Social Justice Tabling
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:baa5d854c0a62d3ba8a19da0738802@vermont-events
 DESCRIPTION:Archway Lounge\, Dion Family Student Center with Students and 
  Projects from Local High School Groups\n\nSources: Vermont.com
@@ -2155,7 +2115,7 @@ BEGIN:VEVENT
 SUMMARY:“Who Are You?” Education for Meaning
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:686c1dcc4d0f92816f43143597189a@vermont-events
 DESCRIPTION:Roy Room\, Dion Family Student Center with Fr. Michael Carter
  \, SSE\, Director of Edmundite Campus Ministry Martin Luther King\, Jr. wr
@@ -2168,7 +2128,7 @@ BEGIN:VEVENT
 SUMMARY:Architecture + Design Film Series\, Robert Irwin
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:b05dfa5954fc522b8092e6f2fd34f4@vermont-events
 DESCRIPTION:Contois Auditorium Robert Irwin: A Desert of Pure Feeling offe
  rs an intimate portrait of one of America’s most influential and unconve
@@ -2182,7 +2142,7 @@ BEGIN:VEVENT
 SUMMARY:Beloved Community in Action
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:35bb46fed2ac923c8bdf4b80773305@vermont-events
 DESCRIPTION:Vermont Room\, Alliot Student Center Come learn about the curr
  ent state of migration enforcement in Vermont\, how standing with one anot
@@ -2195,7 +2155,7 @@ BEGIN:VEVENT
 SUMMARY:Cross-Cultural Conversation
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:d4b201df8bbe3fe529b3e9748eb8d3@vermont-events
 DESCRIPTION:Student Success Center Join us for a cross-cultural awareness 
  conversation where students can share their experiences\, learn about diff
@@ -2208,7 +2168,7 @@ BEGIN:VEVENT
 SUMMARY:A Little Clay & A Lot of Cozy
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:f074e0a17a11a91b404bf546dd2673@vermont-events
 DESCRIPTION:Gathered & Made Join us for a relaxing\, hands-on pottery clas
  s where you'll create your very own mug or tumbler! The design and final l
@@ -2221,7 +2181,7 @@ BEGIN:VEVENT
 SUMMARY:Art as Invitation: Reflect & Respond
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:bf7f29769649f8630db3ec13d2f5d6@vermont-events
 DESCRIPTION:In person at BMAC Inspired by Hayal Pozanti’s The World Sang
   Through Me \, this workshop\, facilitated by Susan Ahl\, invites particip
@@ -2234,7 +2194,7 @@ BEGIN:VEVENT
 SUMMARY:CAB Winter Olympics
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:d8871b9f456bab3adf100bd2c33588@vermont-events
 DESCRIPTION:Rita L. Bole Complex VTSU Winter Olympics Presented by CAB Cor
  nhole\, Dodgeball\, Snowman Making\, and much much more! Food and Drinks p
@@ -2246,7 +2206,7 @@ BEGIN:VEVENT
 SUMMARY:Convergence Project featuring Wanda Houston
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:d11858c992d319c03c25d4adbc4ba1@vermont-events
 DESCRIPTION:Retreat Farm The Convergence Project led by composer and piani
  st Eugene Uman\, and featuring vocalist Wanda Houston\, brings a blend of 
@@ -2260,7 +2220,7 @@ BEGIN:VEVENT
 SUMMARY:Green Mountain Academy Presents - Artificial Autonomy
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:116af51c0cbcda1cf2048f29899121@vermont-events
 DESCRIPTION:Burr and Burton Academy\, Riley Center for the Arts Green Moun
  tain Academy welcomes Williams College Professor Joe Cruz to talk about th
@@ -2275,7 +2235,7 @@ BEGIN:VEVENT
 SUMMARY:Philosophy in the NEK
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:f482a954ddae2a9b9ff72d17db5e08@vermont-events
 DESCRIPTION:Catamount Arts Center Thursday\, January 21\, 2027\, 7:00 PMLo
  cation:Catamount Arts Center115 Eastern Ave. \, VTAdmission: Free!A new mo
@@ -2288,7 +2248,7 @@ BEGIN:VEVENT
 SUMMARY:Women's Basketball vs UMBC
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:5ba2195bf16e77a2f35b37810b99cd@vermont-events
 DESCRIPTION:Patrick Gymnasium Cheer on the Catamounts as Vermont Women’s
   Basketball takes the court at Patrick Gym! Enjoy an afternoon of high-ene
@@ -2301,7 +2261,7 @@ BEGIN:VEVENT
 SUMMARY:Amythyst Kiah
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:d0b6efc19799f643bc21fa5551b18b@vermont-events
 DESCRIPTION:Higher Ground All Ages - On her new album Still + Bright\, Ten
  nessee-bred singer/songwriter explores the vast expanse of her inner world
@@ -2314,7 +2274,7 @@ BEGIN:VEVENT
 SUMMARY:An Evening of Gospel Music
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:cb99f0dc5203a4640019978c6419e9@vermont-events
 DESCRIPTION:McCarthy Arts Center : Celebrating Dr. Martin Luther King\, Jr
  . with the Plattsburgh State Gospel Choir\, Directed by Dexter Criss\, Ph.
@@ -2327,7 +2287,7 @@ BEGIN:VEVENT
 SUMMARY:Club Kid
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:358a632dadfae90cf776d9aedc5788@vermont-events
 DESCRIPTION:Catamount Arts Center Runs through January 30\, 2027. Friday\,
   January 22 through Thursday\, February 4Location:Catamount Arts Center115
@@ -2340,7 +2300,7 @@ BEGIN:VEVENT
 SUMMARY:Disney’s Frozen Jr.
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:2b917f16086f44ac974f8d229eb76a@vermont-events
 DESCRIPTION:Playhouse Runs through January 24\, 2027. The Players present 
  the Sheila Childs Youth Performance of Disney Frozen Jr. Based on the 2018
@@ -2353,7 +2313,7 @@ BEGIN:VEVENT
 SUMMARY:ECHO After Dark: Galactic Odyssey
 DTSTART:20270122T180000
 DTEND:20270122T210000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:489957ad84ee669d376d24915f0340@vermont-events
 DESCRIPTION:ECHO\, Leahy Center for Lake Champlain Friday\, January 22 | 6
  -9 pm Tickets: $30 General Admission / $25 Members + College Students / Ag
@@ -2366,7 +2326,7 @@ BEGIN:VEVENT
 SUMMARY:Full Moon Ski
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:49fc6768aef8fea3c7a79e04377516@vermont-events
 DESCRIPTION:Kingdom Trails Experience Kingdom Trails in a whole new light!
   Join us for an evening of cross-country skiing under the full moon\, surr
@@ -2379,7 +2339,7 @@ BEGIN:VEVENT
 SUMMARY:Live Music Aprés in Stark’s Pub: Jenny and the Betts
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:a4c2bd9e542f003114f356d8c3ab47@vermont-events
 DESCRIPTION:Mad River Glen Thank you to Lawson’s Finest Liquids for help
  ing us to bring local musicians to play at the mountain\n\nSources: Vermon
@@ -2392,7 +2352,7 @@ BEGIN:VEVENT
 SUMMARY:Tour De Moon
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:526214d9070dade7e8f4cf427b223b@vermont-events
 DESCRIPTION:Catamount Outdoor Family Center Experience the magic of a full
   noon night at the Catamount Community Forest with the Catamount Outdoor F
@@ -2405,7 +2365,7 @@ BEGIN:VEVENT
 SUMMARY:Upper Valley Baroque: Multi-Faceted Mozart - Jan. 22
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:3fff64cebc9184c122026629ae591a@vermont-events
 DESCRIPTION:Latchis Theatre The Latchis welcomes Upper Valley Baroque for 
  an orchestra concert titled MULTI-FACETED MOZART on Friday\, Jan. 22\, at 
@@ -2419,7 +2379,7 @@ BEGIN:VEVENT
 SUMMARY:Addison County Traveling Book Club
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:c3098a5a5df6ee68ea20139d98cec3@vermont-events
 DESCRIPTION:Lake Champlain Maritime Museum Free Registration Connect with 
  some of the wonderful historic institutions of Addison County this winter 
@@ -2432,7 +2392,7 @@ BEGIN:VEVENT
 SUMMARY:Burns Night: a Scottish Celebration
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:e78e7ba3681562e06d815619615456@vermont-events
 DESCRIPTION:Elks Club Celebrate Scotland at the 5th Annual Burns Night! Jo
  in us for Scottish dinner\, music\, dancing\, and - of course - traditiona
@@ -2445,7 +2405,7 @@ BEGIN:VEVENT
 SUMMARY:Cider Saturday w/ Mike MacDonald
 DTSTART:20270123T160000
 DTEND:20270123T190000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:f894a469c21f1145d1f4a6f813539b@vermont-events
 DESCRIPTION:Cider We're excited to welcome back Mike MacDonald to our Cide
  r Saturday Night Music Series\, 12/23 from 4-7PM! Join us for a fun evenin
@@ -2458,7 +2418,7 @@ BEGIN:VEVENT
 SUMMARY:Community Seed Swap
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:69a61da378d3b54ce37b64d9f087b8@vermont-events
 DESCRIPTION:Community Library Community seed swap! Bring your sorted seeds
   and exchange them with others! Free small\, plastic sharing bags will be 
@@ -2471,7 +2431,7 @@ BEGIN:VEVENT
 SUMMARY:Film Screening of "Derek vs. Derek"
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:27a07c91f55754e0ceb04b5dad9d85@vermont-events
 DESCRIPTION:Billings Farm & Museum This film explores the intersection of 
  land stewardship\, tradition\, and rewilding. As neighbors Derek Gow and D
@@ -2484,7 +2444,7 @@ BEGIN:VEVENT
 SUMMARY:Free Leonard Peltier
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:c9855651ec7995d87d45768d278a0c@vermont-events
 DESCRIPTION:Catamount Arts Center Saturday\, January 23 at 7:00 pmLocation
  :Catamount Arts Center115 Eastern Avenue \, VTAdmission: FREE!Director: Je
@@ -2497,7 +2457,7 @@ BEGIN:VEVENT
 SUMMARY:Potter Brothers Demo Day
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:da680afabaef1f926fb439837effe8@vermont-events
 DESCRIPTION:Bromley Mountain The Potter Bros Demo Tour is rolling into Bro
  mley Mountain with a stacked demo fleet you do not want to miss. Test the 
@@ -2510,7 +2470,7 @@ BEGIN:VEVENT
 SUMMARY:Recycled Percussion
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:2d8ebe74951d265b46b2c2278d7059@vermont-events
 DESCRIPTION:Paramount Theatre 3PM & 7PM Two shows! Tickets: $39\, $49 + ta
  x/fees Complimentary vouchers are not valid. The legendary New England dru
@@ -2523,7 +2483,7 @@ BEGIN:VEVENT
 SUMMARY:Student Art Show Opening Celebration
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:08c1a4e72f1b1eacd05d104c3289b2@vermont-events
 DESCRIPTION:Museum Free admission thanks to our sponsors Celebrate the ope
  ning of the annual Student Art Show which includes artwork from Kindergart
@@ -2536,7 +2496,7 @@ BEGIN:VEVENT
 SUMMARY:Torching of the Tannenbaums
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:596f9c89931eed05ea667df1b7be68@vermont-events
 DESCRIPTION:Sugarbush Resort The Second Annual holiday tree burning party.
   Saturday\, January 23rd. (PS- We’ll have plenty of trees. No donations.
@@ -2548,7 +2508,7 @@ BEGIN:VEVENT
 SUMMARY:Women's Basketball vs NJIT
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:e4583e586f27994baf39dccdaba603@vermont-events
 DESCRIPTION:Patrick Gymnasium Cheer on the Catamounts as Vermont Women’s
   Basketball takes the court at Patrick Gym! Enjoy an afternoon of high-ene
@@ -2561,7 +2521,7 @@ BEGIN:VEVENT
 SUMMARY:Adaptive Nordic Ski Open House
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:4c85fd83a171f740038d674b480971@vermont-events
 DESCRIPTION:Craftsbury Outdoor Center From @greenmtnadaptivesports Instagr
  am . Green Mountain Adaptive Sports (GMAS) is back at the Center for its f
@@ -2574,7 +2534,7 @@ BEGIN:VEVENT
 SUMMARY:Film Screening of “Derek vs. Derek”
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:b61cfb58228896d99441412ea08046@vermont-events
 DESCRIPTION:Billings Farm & Museum This film explores the intersection of 
  land stewardship\, tradition\, and rewilding. As neighbors Derek Gow and D
@@ -2587,7 +2547,7 @@ BEGIN:VEVENT
 SUMMARY:Ivalas Quartet
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:51b087e63bf6bb4e2e7f5818d7eac1@vermont-events
 DESCRIPTION:Grace United Methodist Church Violin\, Violin\, Viola\, CelloL
  ocation:Grace United Methodist Church36 Central Street \, VTPlease note th
@@ -2600,7 +2560,7 @@ BEGIN:VEVENT
 SUMMARY:Story Jam (adults)
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:e3f4febf9a5ca1406c8bda64702da3@vermont-events
 DESCRIPTION:Catamount Arts Center Sunday\, January 24\, 2027\, 1-2:30 p.m.
  Location:Catamount Arts Center115 Eastern Avenue \, VTFree. Advance regist
@@ -2613,7 +2573,7 @@ BEGIN:VEVENT
 SUMMARY:Beyond the Waterline
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:6e1abf85306a0bb9a93245f3439bcf@vermont-events
 DESCRIPTION:Dudley H. Davis Center Water Connects: Research Across Lake Ch
  amplain's Basin Lake Champlain Sea Grant and the UVM Water Resources Insti
@@ -2626,7 +2586,7 @@ BEGIN:VEVENT
 SUMMARY:Warm Like Bernie. A Cozy Mitten-Making Workshop
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:d435b1ef7a2b0daf4055211fcc2711@vermont-events
 DESCRIPTION:Gathered & Made Turn a favorite old sweater into a cozy\, one-
  of-a-kind pair of mittens! In this hands-on class\, you’ll learn how to 
@@ -2640,7 +2600,7 @@ BEGIN:VEVENT
 SUMMARY:Met Opera: La Fanciulla del West (Puccini)
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:c8487c8c3d9ad412a425931f7b847a@vermont-events
 DESCRIPTION:Paramount Theatre 1PM Lobby doors open and seating begins: 12:
  30PM Tickets: $20 (includes tax) + fees Bring a friend for free! Purchase 
@@ -2653,7 +2613,7 @@ BEGIN:VEVENT
 SUMMARY:MLK Celebration Keynote ft. Dr. Pat Romney
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:a93ae8a985b24d33f1d9faf27ddaca@vermont-events
 DESCRIPTION:Ira Allen Chapel Join us in person or online on Thursday\, Jan
  . 26 from 4:00-5:30 p.m. for an inspiring keynote with Dr. Pat Romney\, an
@@ -2666,7 +2626,7 @@ BEGIN:VEVENT
 SUMMARY:NEW DATE TBD
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:d297d475bf1ffab4a0af0f93755dab@vermont-events
 DESCRIPTION:Alumni House and Silver Pavillion Dr. Kosar is a Professor and
   Associate Chair in the Department of Computer Science and Engineering at 
@@ -2679,7 +2639,7 @@ BEGIN:VEVENT
 SUMMARY:The Sound of Life
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:43b22d892db7a0fe3aa30eddac50bc@vermont-events
 DESCRIPTION:North Branch Nature Center Using dozens of natural sound recor
  dings from all over the world and across a remarkable range of habitats\, 
@@ -2692,7 +2652,7 @@ BEGIN:VEVENT
 SUMMARY:“Our Duty Seems Plain”
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:579e12ec597db1c37f4dd38505c074@vermont-events
 DESCRIPTION:Given Complex Health C.A.R.E. (Cultural Awareness\, Research\,
   and Education) Series Presents Rev. Dr. Martin Luther King Jr. Health Equ
@@ -2705,7 +2665,7 @@ BEGIN:VEVENT
 SUMMARY:Reading Musical Meaning in French Literature\, 1750-1920 ft.
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:84a364632da9d4ab5142946e0c674b@vermont-events
 DESCRIPTION:Billings Library The UVM Humanities Center presents: Silence/N
  oise Faculty Colloquium Series "Reading Musical Meaning in French Literatu
@@ -2719,7 +2679,7 @@ BEGIN:VEVENT
 SUMMARY:Green Mountain Academy Presents
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:169fe3fba1a993b13791a26a7797e0@vermont-events
 DESCRIPTION:Northshire Community Courthouse Green Mountain Academy welcome
  s Poppy Gall of the Vermont Ski and Snowboard Museum to talk about the los
@@ -2732,7 +2692,7 @@ BEGIN:VEVENT
 SUMMARY:Riding with Researchers
 DTSTART:20270128T080000
 DTEND:20270128T160000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:b3294d47e75598e04b9789ccda8a60@vermont-events
 DESCRIPTION:VINS Nature Center Thursday\, January 28 (Make-up date: Friday
  \, January 29) 8 AM - 4 PM General Public: $135\, VINS Members: $120 This 
@@ -2745,7 +2705,7 @@ BEGIN:VEVENT
 SUMMARY:Superbowl of Birding (For High School Students)
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:8ee193930bea30b1603e11da5924a4@vermont-events
 DESCRIPTION:North Branch Nature Center Runs through January 31\, 2027. The
   Superbowl of Birding is a one-of-a-kind competition in coastal Massachuse
@@ -2759,7 +2719,7 @@ BEGIN:VEVENT
 SUMMARY:Women's Basketball vs Maine
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:7d9da97d8550f289d3a895121c8b3d@vermont-events
 DESCRIPTION:Patrick Gymnasium Cheer on the Catamounts as Vermont Women’s
   Basketball takes the court at Patrick Gym! Enjoy an afternoon of high-ene
@@ -2772,7 +2732,7 @@ BEGIN:VEVENT
 SUMMARY:2027 Marathon Ski Festival
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:77ff584ecbf9f22917f023dc4bec4c@vermont-events
 DESCRIPTION:Craftsbury Outdoor Center The Marathon Ski Festival is back fo
  r another fantastic weekend of cross country ski racing. The 2027 Festival
@@ -2785,7 +2745,7 @@ BEGIN:VEVENT
 SUMMARY:A Feast for All Senses: Dinner Inspired by Hayal Pozanti
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:e502b0aa748cda4627140205701ce5@vermont-events
 DESCRIPTION:In person at BMAC Chef Erin Bevan brings her culinary imaginat
  ion to BMAC\, creating a four-course dinner inspired by the lush colors\, 
@@ -2799,7 +2759,7 @@ BEGIN:VEVENT
 SUMMARY:Art Talk: Mokuhanga Sisters
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:1aef9efc3be0d679a9bc5cc40f30cc@vermont-events
 DESCRIPTION:In person at BMAC Discover the art of mokuhanga \, traditional
   Japanese water-based woodblock printmaking\, in a live demonstration feat
@@ -2812,7 +2772,7 @@ BEGIN:VEVENT
 SUMMARY:Flannels & Flapjacks
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:94f5a8f2daa765fc6814b9e42df599@vermont-events
 DESCRIPTION:Bromley Mountain Start your day the Vermont way! Cozy up in yo
  ur favorite flannel and gather 'round the griddle while we flip and serve 
@@ -2825,7 +2785,7 @@ BEGIN:VEVENT
 SUMMARY:Lunar New Year Festival
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:d4757fb056c910bdd2d3d89c9cb51a@vermont-events
 DESCRIPTION:In person at BMAC Organized by the Asian Cultural Center of Ve
  rmont \, this annual celebration features activities for all ages\, includ
@@ -2838,7 +2798,7 @@ BEGIN:VEVENT
 SUMMARY:Sweat & Snuggles Exercise Class + Puppy Cuddles @ The Depot
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:543d4c0110143f85df533c90a93ac7@vermont-events
 DESCRIPTION:The Depot Come join us for a feel-good fitness fundraising eve
  nt featuring adoptable puppies courtesy of For The Love of Dogs Vermont at
@@ -2852,7 +2812,7 @@ BEGIN:VEVENT
 SUMMARY:Sewing Machine Basics: Stitch\, Hem & Mend
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:cae2b4837da25e2c9050184e1a8cd4@vermont-events
 DESCRIPTION:Gathered & Made Ready to finally learn how to use that sewing 
  machine? This beginner-friendly class is all about getting comfortable wit
@@ -2865,7 +2825,7 @@ BEGIN:VEVENT
 SUMMARY:Opening Day Spring 2027
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:d47961842ad022d1fd6b90ceeee920@vermont-events
 DESCRIPTION:Fleming Museum UVM's Fleming Museum of Art's Spring 2027 seaso
  n opens on Tuesday\, February 2 and exhibitions will run through Saturday
@@ -2878,7 +2838,7 @@ BEGIN:VEVENT
 SUMMARY:Kits & Cubs
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:706f34c5c512e2716c9a4e3c36b1e2@vermont-events
 DESCRIPTION:Merck Forest & Farmland Center Runs through February 19\, 2027
  . Bring your toddlers and preschoolers (18 months to 5 years old) for an u
@@ -2891,7 +2851,7 @@ BEGIN:VEVENT
 SUMMARY:Fiddleheads Ensemble with Patrick Ross
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:59a69cd3cbd58f0c3b3b61a3e3f259@vermont-events
 DESCRIPTION:Vermont Folklife Runs through March 11\, 2027. Join this for a
   series of intermediate to advanced level classes for all instruments this
@@ -2903,7 +2863,7 @@ BEGIN:VEVENT
 SUMMARY:You’ve STILL Got a Friend
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:6c8061ce6e11576282eec248229ea9@vermont-events
 DESCRIPTION:Paramount Theatre 7:30PM Lobby doors open: 6:30PM Seating begi
  ns: 7PM Tickets: $35\, $45\, $55 + tax/fees You’ve Still Got a Friend A 
@@ -2916,7 +2876,7 @@ BEGIN:VEVENT
 SUMMARY:2027 Henchey Memorial SuperTour & University of Vermont
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:824acda244205e7182bcf3a839906a@vermont-events
 DESCRIPTION:Craftsbury Outdoor Center Runs through February 7\, 2027. The 
  best skiers in America return to the trails of the Craftsbury Outdoor Cent
@@ -2930,7 +2890,7 @@ BEGIN:VEVENT
 SUMMARY:Banff Film Festival 2027
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:f1c0d0d91c1196d68693133c569486@vermont-events
 DESCRIPTION:Skirack Discover the spirit of adventure with Skirack at the 2
  026/27 Banff Centre Mountain Film Festival World Tour stop in ! Event runs
@@ -2943,7 +2903,7 @@ BEGIN:VEVENT
 SUMMARY:Ikon Pass Stoke Weekend at Stratton - February
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:e54251166bf56c16ee44c5939bf46e@vermont-events
 DESCRIPTION:Ikon Pass Stoke Weekend at - February Mountain Resort The thir
  d Ikon Pass Stoke Weekend at runs Friday through Sunday\, February 5 to 7.
@@ -2957,7 +2917,7 @@ BEGIN:VEVENT
 SUMMARY:Owl Prowl
 DTSTART:20270205T173000
 DTEND:20270205T190000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:e4b522cdfee284fadb2c7fc7e02527@vermont-events
 DESCRIPTION:VINS Nature Center Friday\, February 5 5:30 PM - 7 PM $22 Gene
  ral Public / $18.50 VINS Member Register Today Celebrate Winter in Vermont
@@ -2970,7 +2930,7 @@ BEGIN:VEVENT
 SUMMARY:Banff Film Festival 2027
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:ce7a350e2e447718e764d20d16f048@vermont-events
 DESCRIPTION:Flynn Center for the Performing Arts Discover the spirit of ad
  venture with Skirack at the 2026/27 Banff Centre Mountain Film Festival Wo
@@ -2983,7 +2943,7 @@ BEGIN:VEVENT
 SUMMARY:Ski VT Specialty Food Day
 DTSTART:20270206T110000
 DTEND:20270206T150000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:30275b9204ef8368d9169ef66abc75@vermont-events
 DESCRIPTION:Bromley Mountain Enjoy all the flavors of Vermont during the S
  ki Vermont 2027 Specialty Food Day Tour. This year’s lineup will feature
@@ -2996,7 +2956,7 @@ BEGIN:VEVENT
 SUMMARY:Symposium: Immigrant Artists in Vermont
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:563efb7790e383248ea0d301a2ec97@vermont-events
 DESCRIPTION:In person at BMAC What has drawn immigrant artists to Vermont 
  over the past two centuries? How have their experiences here influenced th
@@ -3009,7 +2969,7 @@ BEGIN:VEVENT
 SUMMARY:Take Your Child to the Library Family Fun Day
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:ad5b645d01278d0891a2df75e13d5d@vermont-events
 DESCRIPTION:Community Library Get ready for a fun-filled day of free famil
  y activities at Community Library. This year's festivities include a mini 
@@ -3023,7 +2983,7 @@ BEGIN:VEVENT
 SUMMARY:Touring Group at the North Star Community Hall
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:024a8cd24326dc0eeb2fb787ad37ec@vermont-events
 DESCRIPTION:North Star Community Hall The Young Tradition Touring Group is
   an ensemble of talented teenage musicians from Vermont\, Massachusetts\, 
@@ -3037,7 +2997,7 @@ BEGIN:VEVENT
 SUMMARY:Young and Strange: Delusionists
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:2052161eebe863318746ab8be56aa7@vermont-events
 DESCRIPTION:Paramount Theatre 7PM Lobby doors open @ 6PM Seating starts @ 
  6:30PM Tickets: $35\, $40 + tax/fees Young & Strange are a comedy illusion
@@ -3050,7 +3010,7 @@ BEGIN:VEVENT
 SUMMARY:Freezy Cheeks 5K Series - Zero Gravity Brewing Co.
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:c5f8cea25e8a2d8ea7d53d163f69a7@vermont-events
 DESCRIPTION:RunVermont Join RunVermont at Zero Gravity Craft Brewery in fo
  r the third race in their Freezy Cheeks 5K Series. The four-race series th
@@ -3064,7 +3024,7 @@ BEGIN:VEVENT
 SUMMARY:Spanish Marathon
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:28de886bd48f4a9b50661ba3e09234@vermont-events
 DESCRIPTION:New England Language Academy Winter in Vermont is long\, and t
  he sun now clocks out before most of us do. Why not come out of it speakin
@@ -3077,7 +3037,7 @@ BEGIN:VEVENT
 SUMMARY:Every Day Big and Small
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:b1398649f006a73a7efdb09aa74561@vermont-events
 DESCRIPTION:Museum During the 2023 and 2024 floods\, Vermonters saw how th
  eir neighbors came together to support each other through difficult times.
@@ -3090,7 +3050,7 @@ BEGIN:VEVENT
 SUMMARY:The Real Draw: Sketching the Permanent Collection
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:9143b54fc3e5b994f5d26228610693@vermont-events
 DESCRIPTION:Yester House at the Southern Vermont Arts Center Discover SVAC
  's Permanent Collection through the practice of slow looking and drawing. 
@@ -3105,7 +3065,7 @@ BEGIN:VEVENT
 SUMMARY:Zara Bode's Little Big Band
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:14c97cd160137cc3178f2fd8fb8434@vermont-events
 DESCRIPTION:Retreat Farm Zara Bode’s Little Big Band performs classic Am
  erican swing to delight the ears\, eyes and feet. Inspired by the American
@@ -3118,7 +3078,7 @@ BEGIN:VEVENT
 SUMMARY:Ethan Allen
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:fc9dab658915abbef2788448c8c669@vermont-events
 DESCRIPTION:Community Library ETHAN ALLEN - THE MAN & THE MYTH Rick Moulto
  n Productions Documentary Film Project Director - Rick Moulton Executive P
@@ -3131,7 +3091,7 @@ BEGIN:VEVENT
 SUMMARY:BLIND BOYS OF ALABAMA present Songs in the Key of Life
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:bd8b1c41ddb81b46283402e4126f82@vermont-events
 DESCRIPTION:Paramount Theatre 7PM Lobby doors open @ 6PM Seating starts @ 
  6:30PM Tickets: $32\, $42\, $52 + tax/fees A 50th Anniversary Celebration 
@@ -3145,7 +3105,7 @@ BEGIN:VEVENT
 SUMMARY:FebFest: A Winter Celebration of Light
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:f6b10912339d61ba60ec72ef25880f@vermont-events
 DESCRIPTION:Bromley Mountain Fireworks\, torchlight parade\, and live musi
  c! Ring in the night with sparks\, music\, and winter wonder! Join us as w
@@ -3158,7 +3118,7 @@ BEGIN:VEVENT
 SUMMARY:Heavy Pour Band @ The Depot (21+)
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:f2f44a98313aedb0317314b531d2b2@vermont-events
 DESCRIPTION:The Depot Come down to The Depot on February 13th (rescheduled
   from Nov 7th) to dance to live music by Heavy Pour Band! $10 Cover Charge
@@ -3171,7 +3131,7 @@ BEGIN:VEVENT
 SUMMARY:In a Pickle Rail Jam at Stratton
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:5f6719d8a6d4272e08e48457cd59ed@vermont-events
 DESCRIPTION:In a Pickle Rail Jam at Mountain Resort Grillo's Pickles and P
  arks bring back the In a Pickle Rail Jam for a second year on Saturday\, F
@@ -3184,7 +3144,7 @@ BEGIN:VEVENT
 SUMMARY:Instrument Petting Zoo at the St. Johnsbury Athenaeum
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:20c5f0a4a145b12b04fbfa5dec10c5@vermont-events
 DESCRIPTION:St. Johnsbury Athenaeum Enjoy the . The Instrument Petting Zoo
   includes a wide variety of traditional acoustic instruments: The majority
@@ -3197,7 +3157,7 @@ BEGIN:VEVENT
 SUMMARY:Love\, Loss\, and What I Wore (Staged Reading)
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:524a2994e8bec9ecdc0e808b08a281@vermont-events
 DESCRIPTION:Playhouse The Players present a staged reading of Love\, Loss
  \, and What I Wore by Nora Ephron & Delia Ephron. This evocative and movin
@@ -3210,7 +3170,7 @@ BEGIN:VEVENT
 SUMMARY:Picturing the Lincolns
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:5b6211230c82b419ad032b5712746f@vermont-events
 DESCRIPTION:Hildene\, The Lincoln Family Home On Christmas Eve of 1985\, a
  n 81-year-old man named Bud Beckwith quietly passed away in a rural Virgin
@@ -3223,7 +3183,7 @@ BEGIN:VEVENT
 SUMMARY:Superb Owls
 DTSTART:20270213T090000
 DTEND:20270213T110000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:ae5a62e9935441b3d9bf5523adbf31@vermont-events
 DESCRIPTION:VINS Nature Center * Saturday\, February 13 / 9:00 AM - 11:00 
  AM $27 General Public $24.50 VINS Members $20 Chaperones Register Today Le
@@ -3236,7 +3196,7 @@ BEGIN:VEVENT
 SUMMARY:Candlelight Valentine
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:33f75a0722678641ddb058da1049dc@vermont-events
 DESCRIPTION:Northshire Community Courthouse Hundreds of candles will light
   the historic courthouse for a romantic setting. Bring someone special to 
@@ -3249,7 +3209,7 @@ BEGIN:VEVENT
 SUMMARY:The Ninety-Pound Rucksack Challenge @ Bromley
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:9ed6ac0892ee2a3fef9e7ee76d6af1@vermont-events
 DESCRIPTION:Bromley Mountain Climb to Glory: Honoring the Roots of America
  n Skiing On February 18\, 2027\, Bromley Mountain will welcome skiers and 
@@ -3263,7 +3223,7 @@ BEGIN:VEVENT
 SUMMARY:VSO Jukebox: 10 Ways to Say I Love You
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:893eab537fd2b4581567305a525d93@vermont-events
 DESCRIPTION:Paramount Theatre 7PM Lobby open and seating begins: 6:30PM Pa
  y-What-You-Can $15\, $20\, $25\, $30 + tax/fees All tickets are seated Gen
@@ -3276,7 +3236,7 @@ BEGIN:VEVENT
 SUMMARY:Tig Notaro: Out of Nowhere
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:cb4e78762c2ce41b12a640249599a2@vermont-events
 DESCRIPTION:Paramount Theatre 7:30 PM Lobby doors open: 6:30PM Seating beg
  ins: 7PM Tickets: $55\, $65\, $75\, $85\, $105 + tax/fees Complimentary vo
@@ -3289,7 +3249,7 @@ BEGIN:VEVENT
 SUMMARY:105th annual Harris Hill Ski Jump
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:3a1266e3092c33cf35fe7d29d71769@vermont-events
 DESCRIPTION:Harris Hill Ski Jump Watch up to 40+ of the world’s top up a
  nd coming ski jumpers from the US and Europe who will compete this year at
@@ -3302,7 +3262,7 @@ BEGIN:VEVENT
 SUMMARY:SHAPE & SHADOW: Animations by Hayley Morris
 DTSTART:20270224T130000
 DTEND:20270224T170000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:a0048ddec6ed1fd5468699d9e53c9f@vermont-events
 DESCRIPTION:December 3\, 2026 – March 1\, 2027 Opening Reception: Decemb
  er 12\, 5:30–7pm Animation Master Class: January 9\, 2027\, 12-3:30 p.m.
@@ -3326,7 +3286,7 @@ BEGIN:VEVENT
 SUMMARY:2027 New England Club Relay Championships
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:83f67ff686ca55709142716cff7347@vermont-events
 DESCRIPTION:Craftsbury Outdoor Center (photo: Tryg Solberg/FasterSkier) Th
  e NENSA Club Relay Championships are back a month earlier than last year. 
@@ -3340,7 +3300,7 @@ BEGIN:VEVENT
 SUMMARY:Beginner Fiddleheads with Eliza Goodell
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:2cdf9cc8fd2f8028d3a76484b1adee@vermont-events
 DESCRIPTION:Vermont Folklife Runs through April 11\, 2027. Join Young Trad
  ition Touring Group alum Eliza Goodell for a series of beginner-friendly f
@@ -3353,7 +3313,7 @@ BEGIN:VEVENT
 SUMMARY:Intermediate Fiddleheads with Sarah Ehrlich
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:5a7721e1918b6d3ae5316128ac54c1@vermont-events
 DESCRIPTION:Vermont Folklife Runs through April 11\, 2027. Join Fiddlehead
  s and Sarah Ehrlich for a series of intermediate level fiddle classes this
@@ -3367,7 +3327,7 @@ BEGIN:VEVENT
 SUMMARY:Category I Dana Talks: Natalie Cartwright
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:c06b1e579a24f876f969a2c952ee0d@vermont-events
 DESCRIPTION:Cyber Fusion Center The Charles A. Dana Category I Lecture Ser
  ies presents "Identifying Firearm Violence from Electronic Health Records 
@@ -3380,7 +3340,7 @@ BEGIN:VEVENT
 SUMMARY:Ikon Pass Stoke Weekend at Stratton - March
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:ed9d35f43b232138c9962c57a5ddf5@vermont-events
 DESCRIPTION:Ikon Pass Stoke Weekend at - March Mountain Resort The fourth 
  and final Ikon Pass Stoke Weekend of the season at runs Friday through Sun
@@ -3394,7 +3354,7 @@ BEGIN:VEVENT
 SUMMARY:Touring Group at the Capital City Grange Contra Dance
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:f7491d29622bb1569dc8567f9b2993@vermont-events
 DESCRIPTION:Capital City Grange The Young Tradition Touring Group is an en
  semble of talented teenage musicians from Vermont\, Massachusetts\, and Ma
@@ -3408,7 +3368,7 @@ BEGIN:VEVENT
 SUMMARY:2027 NCAA Skiing Championships hosted by the University of
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:06727ce04be19d6ea719e2164ce330@vermont-events
 DESCRIPTION:Craftsbury Outdoor Center Runs through March 13\, 2027. It has
   been 30 years in the making\, but the NCAA Skiing Championships are back 
@@ -3422,7 +3382,7 @@ BEGIN:VEVENT
 SUMMARY:Experience Queen with Jesse Agan LIVE @ The Double E Theater
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:f4eb6fe2f0bb8480e83adc17ae28eb@vermont-events
 DESCRIPTION:The Double E Experience Queen returns to The Double E in Essex
  \, VT on March 13\, 2027! (Fun fact: This is also Jesse's 30th birthday!) 
@@ -3436,7 +3396,7 @@ BEGIN:VEVENT
 SUMMARY:#Shred4Nate Memorial Alpine Race at Stratton
 DTSTART:20270313T083000
 DTEND:20270313T160000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:fe228df93781690c39fd5df423a5a7@vermont-events
 DESCRIPTION:#Shred4Nate Memorial Alpine Race at Mountain Resort The ninth 
  annual #Shred4Nate Memorial Alpine Race takes place at on Saturday\, March
@@ -3450,7 +3410,7 @@ BEGIN:VEVENT
 SUMMARY:Freezy Cheeks 5K Series - Switchback Brewing Co.
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:b2a9fbcc3bdc80c1b9c308b8027b56@vermont-events
 DESCRIPTION:RunVermont Join RunVermont at Switchback Brewing Co. in for th
  e fourth and final race in their Freezy Cheeks 5K Series. The four-race se
@@ -3464,7 +3424,7 @@ BEGIN:VEVENT
 SUMMARY:Mar. 14 | But Why Live on Stage!
 DTSTART:20270314T160000
 DTEND:20270314T170000
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:077f47cf50189fdff29162a065a4c1@vermont-events
 DESCRIPTION:But Why is a show led by you\, kids! You ask the questions and
   we find the answers. Join Vermont Public and the Flynn to see But Why in 
@@ -3480,7 +3440,7 @@ BEGIN:VEVENT
 SUMMARY:Music in the North Barn: Samirah Evans
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:30bda0e0e288338a7980981ad55a38@vermont-events
 DESCRIPTION:Retreat Farm Presenting a tasty assortment of Jazz\, Roots\, B
  lues\, Folk\, R&B\, and a whole lot of New Orleans Spice. Prepare to dance
@@ -3493,7 +3453,7 @@ BEGIN:VEVENT
 SUMMARY:HOMESICK at Stratton
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:82f157ff24d54dbc31dcb158e6f40f@vermont-events
 DESCRIPTION:HOMESICK at Mountain Resort HOMESICK\, produced by East Street
   Archives and \, returns March 19 to 21\, 2027\, as a weekend of snowboard
@@ -3506,7 +3466,7 @@ BEGIN:VEVENT
 SUMMARY:Spring Open House
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:ba3a4820e2b4ae193778c6d1390df9@vermont-events
 DESCRIPTION:\, Vermont Explore How You Can Go Beyond with Norwich Visit th
  e Birthplace of ROTC\, where we accept challenges and turn them into achie
@@ -3519,7 +3479,7 @@ BEGIN:VEVENT
 SUMMARY:Half Marathon Unplugged
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:140bc41e976e58ca578c6bb38059f1@vermont-events
 DESCRIPTION:RunVermont With a half marathon\, 2-person relay\, and virtual
   options there is something for every runner (and plenty of fun frills)! T
@@ -3532,7 +3492,7 @@ BEGIN:VEVENT
 SUMMARY:The Furious Bongos Play Zappa
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:65deae8e045ddd02fed93c76324084@vermont-events
 DESCRIPTION:The Double E Theater Frank Zappa’s music is no place to fake
   it. The Furious Bongos bring their gloriously twisted take on his catalog
@@ -3545,7 +3505,7 @@ BEGIN:VEVENT
 SUMMARY:Addison County Traveling Book Club
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:e3eb51d72d19ad8908b1fc4570b808@vermont-events
 DESCRIPTION:Henry Sheldon Museum Join us for the fourth and final installm
  ent of the annual . After meeting at the Lake Champlain Maritime Museum\, 
@@ -3558,7 +3518,7 @@ BEGIN:VEVENT
 SUMMARY:Touring Group at the Young Tradition Festival
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:95f6dd28ac370cbf9e01495ae14af1@vermont-events
 DESCRIPTION:Contois Auditorium The Young Tradition Touring Group is an ens
  emble of talented teenage musicians from Vermont\, Massachusetts\, and Mai
@@ -3572,7 +3532,7 @@ BEGIN:VEVENT
 SUMMARY:M&T Bank Vermont City Marathon and Relay
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:887e95197c9a3327856070891aae63@vermont-events
 DESCRIPTION:RunVermont Join in on the fun at the M&T Bank Vermont City Mar
  athon & Relay\, Vermont's largest single-day sporting event\, held every M
@@ -3585,7 +3545,7 @@ BEGIN:VEVENT
 SUMMARY:Grafton Fire & Rescue Fall Foliage Sale
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271010
-DTSTAMP:20261224T175017Z
+DTSTAMP:20261225T175118Z
 UID:b303d66805921ffec01f209d89516a@vermont-events
 DESCRIPTION:Fire & Rescue Fall Foliage Sale Fire & Rescue 46th Annual Volu
  nteer Fire Department & Rescue Squad Fundraising Event. This event spans t
